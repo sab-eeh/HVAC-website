@@ -95,9 +95,9 @@ export const services = [
     slug: "air-conditioners",
     category: "hvac",
     categoryTitle: "HVAC",
-    title: "AC Repair & Air Conditioning Services",
-    short:
-  "Need AC repair in Pingree Grove, IL? Advance Thermo Care provides AC repair and maintenance for nearby homes. Schedule service today.",
+    title: "AC Repair in Pingree Grove, IL",
+   short:
+  "Need AC repair in Pingree Grove, IL? Advance Thermo Care provides professional air conditioning repair, maintenance, and troubleshooting for homes in Pingree Grove and nearby areas.",
     description:
            "Looking for AC repair in Pingree Grove, IL? Advance Thermo Care diagnoses and repairs central air conditioning systems, including cooling problems, refrigerant issues, frozen coils, electrical faults and system breakdowns.",
     image: hvacImg,
@@ -134,6 +134,10 @@ export const services = [
         q: "Do you service ductless mini-splits?",
         a: "Yes, including multi-zone systems and inverter units.",
       },
+      {
+  q: "Do you provide AC repair in Pingree Grove, IL?",
+  a: "Yes. Advance Thermo Care provides AC repair and maintenance for homes in Pingree Grove and nearby communities.",
+},
     ],
   },
   {
