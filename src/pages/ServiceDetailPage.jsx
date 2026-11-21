@@ -54,7 +54,20 @@ export function ServiceDetailPage({ categorySlug, slug }) {
     </p>
   </div>
 )}
+{service.slug === "furnaces" && (
+  <div className="mt-10">
+    <h2 className="text-2xl font-bold text-[#1D1A17] sm:text-3xl">
+      Furnace Repair in Pingree Grove & Nearby Areas
+    </h2>
 
+    <p className="mt-4 max-w-3xl text-base leading-7 text-slate-600">
+      Advance Thermo Care provides professional furnace repair and heating
+      service for homeowners in Pingree Grove, Hampshire, Gilberts, Huntley,
+      and nearby communities. We diagnose heating problems, ignition issues,
+      airflow problems, blower failures, and other common furnace issues.
+    </p>
+  </div>
+)}
 {service.slug === "heat-pumps-ductwork" && (
   <div className="mt-10">
     <h2 className="text-2xl font-bold text-[#1D1A17] sm:text-3xl">

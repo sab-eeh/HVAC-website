@@ -50,9 +50,9 @@ export const services = [
     slug: "furnaces",
     category: "hvac",
     categoryTitle: "HVAC",
-    title: "Furnace Repair & Heating Services",
+    title: "Furnace Repair in Pingree Grove, IL",
     short:
-  "Need furnace repair in Pingree Grove, IL? Advance Thermo Care provides gas and electric furnace repair and maintenance. Request service today.",
+  "Need furnace repair in Pingree Grove, IL? Advance Thermo Care provides professional furnace repair, maintenance, and troubleshooting for homes in Pingree Grove and nearby areas.",
     description:
   "Need reliable furnace repair in Pingree Grove, IL? Advance Thermo Care provides professional repair and maintenance for gas, electric and high-efficiency furnaces in Pingree Grove, Hampshire and nearby Illinois communities. Our technicians diagnose common heating problems such as furnaces blowing cold air, frequent cycling, ignition failures, faulty flame sensors, airflow problems, unusual noises and system shutdowns. We inspect the system to identify the cause and recommend the appropriate repair or maintenance. Contact Advance Thermo Care to request furnace service.",
     image: heroImg,
@@ -78,6 +78,10 @@ export const services = [
     ],
     faqs: [
       {
+  q: "Do you provide furnace repair in Pingree Grove, IL?",
+  a: "Yes. Advance Thermo Care provides furnace repair and maintenance for homes in Pingree Grove and nearby communities.",
+},
+      {
         q: "How often should a furnace be serviced?",
         a: "Once a year, ideally in early fall before the heating season starts.",
       },
@@ -89,6 +93,10 @@ export const services = [
         q: "Do you offer emergency no-heat service?",
         a: "Please call during business hours to discuss urgent no-heat service.",
       },
+      {
+  q: "Do you provide furnace repair in Pingree Grove, IL?",
+  a: "Yes. Advance Thermo Care provides furnace repair and maintenance for homes in Pingree Grove and nearby communities.",
+},
     ],
   },
   {
