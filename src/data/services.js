@@ -12,7 +12,7 @@ export const categories = [
     slug: "hvac",
     title: "HVAC",
     
-heading: "HVAC Repair in Hampshire & Pingree Grove, IL",
+heading: "HVAC Repair in Pingree Grove, IL",
 short: "AC repair, furnace repair, heat pump service, ductwork and thermostat solutions.",
 description:
   "Need heating or cooling repair? Advance Thermo Care provides residential HVAC repair, maintenance and ductwork services in Hampshire, Pingree Grove and nearby Illinois communities. Contact us by phone or request service online. Ask about same-day appointments; availability is confirmed when you contact us.",
