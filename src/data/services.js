@@ -21,8 +21,8 @@ description:
   },
   {
     slug: "refrigeration",
-    title: "Refrigeration Repair & Service",
-heading: "Commercial & Residential Refrigeration Repair",
+   title: "Commercial Refrigeration Repair in Pingree Grove, IL",
+heading: "Commercial Refrigeration Repair in Pingree Grove, IL",
 short:
   "Need commercial refrigeration repair in Pingree Grove, IL? Advance Thermo Care repairs walk-in coolers, commercial freezers, refrigerators, condensers and evaporators.",
 description:
