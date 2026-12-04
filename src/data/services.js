@@ -341,7 +341,7 @@ description:
     slug: "walk-in-coolers",
     category: "refrigeration",
     categoryTitle: "Refrigeration",
-    title: "Walk-In Cooler Services",
+    title: "Walk-In Cooler Repair in Pingree Grove, IL",
     short: "Walk-in cooler and freezer repair, maintenance and installation.",
     description:
       "Walk-ins are business-critical. We handle sealed systems, controls, doors, panels and gaskets, plus preventive maintenance programs that keep temperatures logged and stable.",
