@@ -216,7 +216,7 @@ export function ContactForm() {
             <option value="">Any time</option>
             <option>Morning (8am – 12pm)</option>
             <option>Afternoon (12pm – 4pm)</option>
-            <option>Evening (4pm – 7pm)</option>
+            
           </select>
           <FieldError id="time-error" message={errorFor("time")} />
         </div>
