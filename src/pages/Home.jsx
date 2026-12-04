@@ -21,8 +21,8 @@ export function Home() {
       <section className="container-x py-20 lg:py-28">
         <SectionHeading
           eyebrow="What We Do"
-          title="Three specialties, one trusted team"
-          text="Residential and light-commercial heating and cooling, commercial and residential refrigeration, and factory-level service for premium appliances."
+         title="HVAC, Refrigeration & Appliance Repair"
+          text="Professional HVAC, refrigeration, and appliance repair services for homes and businesses in Pingree Grove, IL and surrounding areas."
         />
         <RevealGroup className="mt-12 grid gap-6 lg:grid-cols-3">
           {categories.map((cat) => (
