@@ -6,14 +6,12 @@ function Counter({ value, suffix }) {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-60px" });
   const reduce = useReducedMotion();
-  const [display, setDisplay] = useState(0);
+  // Start at the real value so the server-rendered HTML (what Google sees) shows
+  // the actual number instead of "0+". The count-up animation runs in the browser only.
+  const [display, setDisplay] = useState(value);
 
   useEffect(() => {
-    if (!inView) return;
-    if (reduce) {
-      setDisplay(value);
-      return;
-    }
+    if (!inView || reduce) return;
     let raf;
     const duration = 1200;
     const start = performance.now();

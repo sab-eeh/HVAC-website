@@ -3,15 +3,15 @@ import { AnimatePresence, motion } from "framer-motion";
 import { X } from "lucide-react";
 import SectionHeading from "./SectionHeading";
 import { RevealGroup, RevealItem } from "./Reveal";
-import heroTech from "../assets/hero image.png";
-import outdoorService from "../assets/hero image1.jpg";
+import heroTech from "../assets/gallery-rooftop.webp";
+import outdoorService from "../assets/gallery-condenser.webp";
 import installCrew from "../assets/process.jpg";
 import premiumAppliances from "../assets/appliances.jpg";
 import refrigerationDetail from "../assets/detail.jpg";
-import image4 from "../assets/image 4.jpeg";
-import image5 from "../assets/image 5.jpeg";
-import image6 from "../assets/image 6.jpeg";
-import image7 from "../assets/image 7.jpeg";
+import image4 from "../assets/gallery-4.webp";
+import image5 from "../assets/gallery-5.webp";
+import image6 from "../assets/gallery-6.webp";
+import image7 from "../assets/gallery-7.webp";
 
 const images = [
   {
@@ -19,14 +19,14 @@ const images = [
     alt: "Technician repairing an outdoor HVAC unit on a rooftop",
     span: "sm:col-span-2 md:col-span-2 md:row-span-2",
     width: 1600,
-    height: 1067,
+    height: 854,
   },
   {
     src: outdoorService,
     alt: "HVAC technician servicing an air conditioner condenser beside a home",
     span: "sm:col-span-1",
-    width: 1600,
-    height: 1067,
+    width: 1200,
+    height: 630,
   },
   {
     src: installCrew,
@@ -44,31 +44,31 @@ const images = [
   },
   {
     src: image4,
-    alt: "HVAC image",
+    alt: "Carrier central air conditioner condenser installed outside a home",
     span: "sm:col-span-1 md:col-span-1",
-    width: 1600,
-    height: 1067,
+    width: 900,
+    height: 1200,
   },
   {
     src: image5,
-    alt: "microwave and oven installation",
+    alt: "Stainless steel range installed in a home kitchen",
     span: "sm:col-span-1 md:col-span-1",
     width: 1600,
-    height: 1067,
+    height: 1200,
   },
   {
     src: image6,
-    alt: "appliance installation",
+    alt: "Rinnai tankless water heater mounted on a basement wall",
     span: "sm:col-span-1 md:col-span-1",
-    width: 1600,
-    height: 1067,
+    width: 1200,
+    height: 1600,
   },
   {
     src: image7,
-    alt: "Appliance installation",
+    alt: "Carrier high-efficiency gas furnace installed in a basement",
     span: "sm:col-span-1 md:col-span-1",
-    width: 1600,
-    height: 1067,
+    width: 1200,
+    height: 1600,
   },
 ];
 

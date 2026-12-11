@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { AlertTriangle, Check, ChevronDown, Wrench } from "lucide-react";
 import PageHero from "../components/PageHero";
@@ -232,23 +231,19 @@ export function ServiceDetailPage({ categorySlug, slug }) {
 }
 
 function Faq({ q, a }) {
-  const [open, setOpen] = useState(false);
+  // <details> keeps the answer in the page HTML (good for Google and the FAQ
+  // schema) while still opening and closing on click.
   return (
-    <div>
-      <button
-        type="button"
-        onClick={() => setOpen((v) => !v)}
-        aria-expanded={open}
-        className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-bold"
-      >
+    <details className="group">
+      <summary className="flex w-full cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-left text-sm font-bold [&::-webkit-details-marker]:hidden">
         {q}
         <ChevronDown
-          className={`h-4 w-4 shrink-0 text-primary transition-transform ${open ? "rotate-180" : ""}`}
+          className="h-4 w-4 shrink-0 text-primary transition-transform group-open:rotate-180"
           aria-hidden="true"
         />
-      </button>
-      {open ? <p className="px-5 pb-5 text-sm leading-relaxed text-muted-foreground">{a}</p> : null}
-    </div>
+      </summary>
+      <p className="px-5 pb-5 text-sm leading-relaxed text-muted-foreground">{a}</p>
+    </details>
   );
 }
 
