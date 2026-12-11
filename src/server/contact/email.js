@@ -5,7 +5,7 @@ const FROM_EMAIL = process.env.CONTACT_FROM_EMAIL || "service@advancethermocare.
 const FROM_NAME = process.env.CONTACT_FROM_NAME || BUSINESS_NAME;
 const BUSINESS_PHONE = "708 981 9065";
 const BUSINESS_ADDRESS = "1331 Sedona Dr, Pingree Grove, IL 60140";
-const BUSINESS_HOURS = ["Mon-Fri 7:00 AM-5:00 PM", "Sat 9:00 AM-2:00 PM", "Sunday Closed"];
+const BUSINESS_HOURS = ["Mon-Fri 8:00 AM-5:00 PM", "Sat 9:00 AM-2:00 PM", "Sunday Closed"];
 
 let transporter;
 let verificationPromise;
