@@ -93,10 +93,6 @@ export const services = [
         q: "Do you offer emergency no-heat service?",
         a: "Please call during business hours to discuss urgent no-heat service.",
       },
-      {
-  q: "Do you provide furnace repair in Pingree Grove, IL?",
-  a: "Yes. Advance Thermo Care provides furnace repair and maintenance for homes in Pingree Grove and nearby communities.",
-},
     ],
   },
   {
