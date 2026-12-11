@@ -1,4 +1,6 @@
+import { Link } from "@tanstack/react-router";
 import { MapPin, Clock, Phone } from "lucide-react";
+import { towns } from "../data/towns";
 import { siteConfig } from "../data/siteConfig";
 import { Reveal } from "./Reveal";
 import Button from "./Button";
@@ -17,14 +19,26 @@ export function ServiceArea() {
             scheduled same-day or next-day, subject to availability during business hours.
           </p>
           <ul className="mt-7 flex flex-wrap gap-2">
-            {siteConfig.areasServed.map((a) => (
-              <li
-                key={a}
-                className="rounded-full border border-border bg-card px-3.5 py-1.5 text-sm font-medium"
-              >
-                {a}
-              </li>
-            ))}
+            {siteConfig.areasServed.map((a) => {
+              const town = towns.find((t) => `${t.name}, ${t.state}` === a);
+              return (
+                <li key={a}>
+                  {town ? (
+                    <Link
+                      to="/service-areas/$town"
+                      params={{ town: town.slug }}
+                      className="block rounded-full border border-primary/40 bg-card px-3.5 py-1.5 text-sm font-semibold text-primary transition-colors hover:border-primary"
+                    >
+                      {a}
+                    </Link>
+                  ) : (
+                    <span className="block rounded-full border border-border bg-card px-3.5 py-1.5 text-sm font-medium">
+                      {a}
+                    </span>
+                  )}
+                </li>
+              );
+            })}
           </ul>
           <dl className="mt-8 grid gap-4 sm:grid-cols-2">
             <div className="flex gap-3">

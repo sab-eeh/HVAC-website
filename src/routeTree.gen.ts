@@ -13,13 +13,14 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
-import { Route as ServiceAreasRouteImport } from './routes/service-areas'
 import { Route as HighEndAppliancesIndexRouteImport } from './routes/high-end-appliances.index'
 import { Route as HighEndAppliancesSlugRouteImport } from './routes/high-end-appliances.$slug'
 import { Route as HvacIndexRouteImport } from './routes/hvac.index'
 import { Route as HvacSlugRouteImport } from './routes/hvac.$slug'
 import { Route as RefrigerationIndexRouteImport } from './routes/refrigeration.index'
 import { Route as RefrigerationSlugRouteImport } from './routes/refrigeration.$slug'
+import { Route as ServiceAreasIndexRouteImport } from './routes/service-areas.index'
+import { Route as ServiceAreasTownRouteImport } from './routes/service-areas.$town'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -39,11 +40,6 @@ const ContactRoute = ContactRouteImport.update({
 const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
   id: '/privacy-policy',
   path: '/privacy-policy',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServiceAreasRoute = ServiceAreasRouteImport.update({
-  id: '/service-areas',
-  path: '/service-areas',
   getParentRoute: () => rootRouteImport,
 } as any)
 const HighEndAppliancesIndexRoute = HighEndAppliancesIndexRouteImport.update({
@@ -76,32 +72,44 @@ const RefrigerationSlugRoute = RefrigerationSlugRouteImport.update({
   path: '/refrigeration/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServiceAreasIndexRoute = ServiceAreasIndexRouteImport.update({
+  id: '/service-areas/',
+  path: '/service-areas/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiceAreasTownRoute = ServiceAreasTownRouteImport.update({
+  id: '/service-areas/$town',
+  path: '/service-areas/$town',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
-  '/service-areas': typeof ServiceAreasRoute
   '/high-end-appliances/$slug': typeof HighEndAppliancesSlugRoute
   '/hvac/$slug': typeof HvacSlugRoute
   '/refrigeration/$slug': typeof RefrigerationSlugRoute
+  '/service-areas/$town': typeof ServiceAreasTownRoute
   '/high-end-appliances/': typeof HighEndAppliancesIndexRoute
   '/hvac/': typeof HvacIndexRoute
   '/refrigeration/': typeof RefrigerationIndexRoute
+  '/service-areas/': typeof ServiceAreasIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
-  '/service-areas': typeof ServiceAreasRoute
   '/high-end-appliances/$slug': typeof HighEndAppliancesSlugRoute
   '/hvac/$slug': typeof HvacSlugRoute
   '/refrigeration/$slug': typeof RefrigerationSlugRoute
+  '/service-areas/$town': typeof ServiceAreasTownRoute
   '/high-end-appliances': typeof HighEndAppliancesIndexRoute
   '/hvac': typeof HvacIndexRoute
   '/refrigeration': typeof RefrigerationIndexRoute
+  '/service-areas': typeof ServiceAreasIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -109,13 +117,14 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
-  '/service-areas': typeof ServiceAreasRoute
   '/high-end-appliances/$slug': typeof HighEndAppliancesSlugRoute
   '/hvac/$slug': typeof HvacSlugRoute
   '/refrigeration/$slug': typeof RefrigerationSlugRoute
+  '/service-areas/$town': typeof ServiceAreasTownRoute
   '/high-end-appliances/': typeof HighEndAppliancesIndexRoute
   '/hvac/': typeof HvacIndexRoute
   '/refrigeration/': typeof RefrigerationIndexRoute
+  '/service-areas/': typeof ServiceAreasIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -124,39 +133,42 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/privacy-policy'
-    | '/service-areas'
     | '/high-end-appliances/$slug'
     | '/hvac/$slug'
     | '/refrigeration/$slug'
+    | '/service-areas/$town'
     | '/high-end-appliances/'
     | '/hvac/'
     | '/refrigeration/'
+    | '/service-areas/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/about'
     | '/contact'
     | '/privacy-policy'
-    | '/service-areas'
     | '/high-end-appliances/$slug'
     | '/hvac/$slug'
     | '/refrigeration/$slug'
+    | '/service-areas/$town'
     | '/high-end-appliances'
     | '/hvac'
     | '/refrigeration'
+    | '/service-areas'
   id:
     | '__root__'
     | '/'
     | '/about'
     | '/contact'
     | '/privacy-policy'
-    | '/service-areas'
     | '/high-end-appliances/$slug'
     | '/hvac/$slug'
     | '/refrigeration/$slug'
+    | '/service-areas/$town'
     | '/high-end-appliances/'
     | '/hvac/'
     | '/refrigeration/'
+    | '/service-areas/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -164,13 +176,14 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   ContactRoute: typeof ContactRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
-  ServiceAreasRoute: typeof ServiceAreasRoute
   HighEndAppliancesSlugRoute: typeof HighEndAppliancesSlugRoute
   HvacSlugRoute: typeof HvacSlugRoute
   RefrigerationSlugRoute: typeof RefrigerationSlugRoute
+  ServiceAreasTownRoute: typeof ServiceAreasTownRoute
   HighEndAppliancesIndexRoute: typeof HighEndAppliancesIndexRoute
   HvacIndexRoute: typeof HvacIndexRoute
   RefrigerationIndexRoute: typeof RefrigerationIndexRoute
+  ServiceAreasIndexRoute: typeof ServiceAreasIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -201,13 +214,6 @@ declare module '@tanstack/react-router' {
       path: '/privacy-policy'
       fullPath: '/privacy-policy'
       preLoaderRoute: typeof PrivacyPolicyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/service-areas': {
-      id: '/service-areas'
-      path: '/service-areas'
-      fullPath: '/service-areas'
-      preLoaderRoute: typeof ServiceAreasRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/high-end-appliances/': {
@@ -252,6 +258,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RefrigerationSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/service-areas/': {
+      id: '/service-areas/'
+      path: '/service-areas'
+      fullPath: '/service-areas/'
+      preLoaderRoute: typeof ServiceAreasIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-areas/$town': {
+      id: '/service-areas/$town'
+      path: '/service-areas/$town'
+      fullPath: '/service-areas/$town'
+      preLoaderRoute: typeof ServiceAreasTownRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -260,13 +280,14 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   ContactRoute: ContactRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
-  ServiceAreasRoute: ServiceAreasRoute,
   HighEndAppliancesSlugRoute: HighEndAppliancesSlugRoute,
   HvacSlugRoute: HvacSlugRoute,
   RefrigerationSlugRoute: RefrigerationSlugRoute,
+  ServiceAreasTownRoute: ServiceAreasTownRoute,
   HighEndAppliancesIndexRoute: HighEndAppliancesIndexRoute,
   HvacIndexRoute: HvacIndexRoute,
   RefrigerationIndexRoute: RefrigerationIndexRoute,
+  ServiceAreasIndexRoute: ServiceAreasIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

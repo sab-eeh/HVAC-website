@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { pageHead } from "../lib/seo";
+import { towns } from "../data/towns";
 
 const title =
   "HVAC Service Areas in Pingree Grove, IL | Advance Thermo Care";
@@ -152,14 +153,26 @@ function ServiceAreasPage() {
           </div>
 
           <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-            {cities.map((city) => (
-              <div
-                key={city}
-                className="rounded-xl border border-black/10 bg-[#f8f6f1] px-4 py-3 text-sm font-medium"
-              >
-                {city}
-              </div>
-            ))}
+            {cities.map((city) => {
+              const town = towns.find((t) => `${t.name}, ${t.state}` === city);
+              return town ? (
+                <Link
+                  key={city}
+                  to="/service-areas/$town"
+                  params={{ town: town.slug }}
+                  className="rounded-xl border border-primary/40 bg-white px-4 py-3 text-sm font-semibold text-primary transition hover:border-primary hover:bg-primary/5"
+                >
+                  {city} →
+                </Link>
+              ) : (
+                <div
+                  key={city}
+                  className="rounded-xl border border-black/10 bg-[#f8f6f1] px-4 py-3 text-sm font-medium"
+                >
+                  {city}
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>
@@ -228,7 +241,7 @@ function ServiceAreasPage() {
   );
 }
 
-export const Route = createFileRoute("/service-areas")({
+export const Route = createFileRoute("/service-areas/")({
   head: () =>
     pageHead({
       title,

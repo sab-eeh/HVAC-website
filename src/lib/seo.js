@@ -94,3 +94,37 @@ export function serviceFaqSchema(service) {
     })),
   };
 }
+
+export function townSchemas(town, path) {
+  const url = absoluteUrl(path);
+  const city = { "@type": "City", name: `${town.name}, ${town.state}` };
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      name: `HVAC, refrigeration and appliance repair in ${town.name}, ${town.state}`,
+      serviceType: "HVAC repair",
+      url,
+      provider: { "@id": `${siteConfig.siteUrl}/#business` },
+      areaServed: city,
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: town.faqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.q,
+        acceptedAnswer: { "@type": "Answer", text: faq.a },
+      })),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
+        { "@type": "ListItem", position: 2, name: "Service Areas", item: absoluteUrl("/service-areas") },
+        { "@type": "ListItem", position: 3, name: `${town.name}, ${town.state}`, item: url },
+      ],
+    },
+  ];
+}
