@@ -64,7 +64,7 @@ export function localBusinessSchema() {
         "@type": "OpeningHoursSpecification",
         dayOfWeek: "Saturday",
         opens: "09:00",
-        closes: "14:00",
+        closes: "17:00",
       },
     ],
   };
