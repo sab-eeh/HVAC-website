@@ -9,6 +9,13 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 export default defineConfig({
   nitro: {
     preset: "vercel",
+    vercel: {
+      config: {
+        // Daily blog import from the Soro RSS feed (13:17 UTC = morning in Illinois).
+        // Vercel calls this path with "Authorization: Bearer $CRON_SECRET".
+        crons: [{ path: "/api/blog/sync", schedule: "17 13 * * *" }],
+      },
+    },
   },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).

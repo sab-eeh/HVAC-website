@@ -4,7 +4,13 @@ export const absoluteUrl = (path = "/") => new URL(path, `${siteConfig.siteUrl}/
 
 export const defaultShareImage = "/og-image.jpg";
 
-export function pageHead({ title, description, path = "/", type = "website", image = defaultShareImage }) {
+export function pageHead({
+  title,
+  description,
+  path = "/",
+  type = "website",
+  image = defaultShareImage,
+}) {
   const url = absoluteUrl(path);
   const imageUrl = absoluteUrl(image);
 
@@ -122,8 +128,50 @@ export function townSchemas(town, path) {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
-        { "@type": "ListItem", position: 2, name: "Service Areas", item: absoluteUrl("/service-areas") },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Service Areas",
+          item: absoluteUrl("/service-areas"),
+        },
         { "@type": "ListItem", position: 3, name: `${town.name}, ${town.state}`, item: url },
+      ],
+    },
+  ];
+}
+
+export function noindex(head) {
+  return {
+    ...head,
+    meta: head.meta.map((m) =>
+      m.name === "robots" ? { name: "robots", content: "noindex, follow" } : m,
+    ),
+  };
+}
+
+export function blogPostSchemas(post, path) {
+  const url = absoluteUrl(path);
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      headline: post.title,
+      description: post.excerpt || undefined,
+      image: post.image_url ? [post.image_url] : [absoluteUrl(defaultShareImage)],
+      datePublished: post.published_at,
+      dateModified: post.updated_at || post.published_at,
+      author: { "@type": "Organization", name: siteConfig.name, url: siteConfig.siteUrl },
+      publisher: { "@id": `${siteConfig.siteUrl}/#business` },
+      mainEntityOfPage: { "@type": "WebPage", "@id": url },
+      url,
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
+        { "@type": "ListItem", position: 2, name: "Blog", item: absoluteUrl("/blog") },
+        { "@type": "ListItem", position: 3, name: post.title, item: url },
       ],
     },
   ];

@@ -14,3 +14,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.advancethermocare.com/sitemap.xml
+Sitemap: https://www.advancethermocare.com/blog-sitemap.xml

@@ -111,6 +111,7 @@ export function Navbar() {
           </div>
 
           <NavLink {...mainNav[2]} />
+          <NavLink {...mainNav[3]} />
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">

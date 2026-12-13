@@ -4,6 +4,7 @@ export const mainNav = [
   { label: "Home", to: "/" },
   { label: "About Us", to: "/about" },
   { label: "Service Areas", to: "/service-areas" },
+  { label: "Blog", to: "/blog" },
   { label: "Contact Us", to: "/contact" },
 ];
 

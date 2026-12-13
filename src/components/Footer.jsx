@@ -47,6 +47,7 @@ export function Footer() {
 
         <FooterCol title="Company">
           <FooterLink to="/about">About</FooterLink>
+          <FooterLink to="/blog">Blog</FooterLink>
           <FooterLink to="/contact">Contact</FooterLink>
           <FooterLink to="/contact" hash="service-area">
             Service Area

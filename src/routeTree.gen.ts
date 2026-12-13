@@ -11,8 +11,11 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as BlogSitemapDotxmlRouteImport } from './routes/blog-sitemap[.]xml'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
+import { Route as BlogIndexRouteImport } from './routes/blog.index'
+import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as HighEndAppliancesIndexRouteImport } from './routes/high-end-appliances.index'
 import { Route as HighEndAppliancesSlugRouteImport } from './routes/high-end-appliances.$slug'
 import { Route as HvacIndexRouteImport } from './routes/hvac.index'
@@ -21,6 +24,7 @@ import { Route as RefrigerationIndexRouteImport } from './routes/refrigeration.i
 import { Route as RefrigerationSlugRouteImport } from './routes/refrigeration.$slug'
 import { Route as ServiceAreasIndexRouteImport } from './routes/service-areas.index'
 import { Route as ServiceAreasTownRouteImport } from './routes/service-areas.$town'
+import { Route as ApiBlogSyncRouteImport } from './routes/api.blog.sync'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -32,6 +36,11 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogSitemapDotxmlRoute = BlogSitemapDotxmlRouteImport.update({
+  id: '/blog-sitemap.xml',
+  path: '/blog-sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
@@ -40,6 +49,16 @@ const ContactRoute = ContactRouteImport.update({
 const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
   id: '/privacy-policy',
   path: '/privacy-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/blog/',
+  path: '/blog/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 const HighEndAppliancesIndexRoute = HighEndAppliancesIndexRouteImport.update({
@@ -82,108 +101,141 @@ const ServiceAreasTownRoute = ServiceAreasTownRouteImport.update({
   path: '/service-areas/$town',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiBlogSyncRoute = ApiBlogSyncRouteImport.update({
+  id: '/api/blog/sync',
+  path: '/api/blog/sync',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/blog-sitemap.xml': typeof BlogSitemapDotxmlRoute
   '/contact': typeof ContactRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/high-end-appliances/$slug': typeof HighEndAppliancesSlugRoute
   '/hvac/$slug': typeof HvacSlugRoute
   '/refrigeration/$slug': typeof RefrigerationSlugRoute
   '/service-areas/$town': typeof ServiceAreasTownRoute
+  '/blog/': typeof BlogIndexRoute
   '/high-end-appliances/': typeof HighEndAppliancesIndexRoute
   '/hvac/': typeof HvacIndexRoute
   '/refrigeration/': typeof RefrigerationIndexRoute
   '/service-areas/': typeof ServiceAreasIndexRoute
+  '/api/blog/sync': typeof ApiBlogSyncRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/blog-sitemap.xml': typeof BlogSitemapDotxmlRoute
   '/contact': typeof ContactRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/high-end-appliances/$slug': typeof HighEndAppliancesSlugRoute
   '/hvac/$slug': typeof HvacSlugRoute
   '/refrigeration/$slug': typeof RefrigerationSlugRoute
   '/service-areas/$town': typeof ServiceAreasTownRoute
+  '/blog': typeof BlogIndexRoute
   '/high-end-appliances': typeof HighEndAppliancesIndexRoute
   '/hvac': typeof HvacIndexRoute
   '/refrigeration': typeof RefrigerationIndexRoute
   '/service-areas': typeof ServiceAreasIndexRoute
+  '/api/blog/sync': typeof ApiBlogSyncRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/blog-sitemap.xml': typeof BlogSitemapDotxmlRoute
   '/contact': typeof ContactRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/high-end-appliances/$slug': typeof HighEndAppliancesSlugRoute
   '/hvac/$slug': typeof HvacSlugRoute
   '/refrigeration/$slug': typeof RefrigerationSlugRoute
   '/service-areas/$town': typeof ServiceAreasTownRoute
+  '/blog/': typeof BlogIndexRoute
   '/high-end-appliances/': typeof HighEndAppliancesIndexRoute
   '/hvac/': typeof HvacIndexRoute
   '/refrigeration/': typeof RefrigerationIndexRoute
   '/service-areas/': typeof ServiceAreasIndexRoute
+  '/api/blog/sync': typeof ApiBlogSyncRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
     | '/about'
+    | '/blog-sitemap.xml'
     | '/contact'
     | '/privacy-policy'
+    | '/blog/$slug'
     | '/high-end-appliances/$slug'
     | '/hvac/$slug'
     | '/refrigeration/$slug'
     | '/service-areas/$town'
+    | '/blog/'
     | '/high-end-appliances/'
     | '/hvac/'
     | '/refrigeration/'
     | '/service-areas/'
+    | '/api/blog/sync'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/about'
+    | '/blog-sitemap.xml'
     | '/contact'
     | '/privacy-policy'
+    | '/blog/$slug'
     | '/high-end-appliances/$slug'
     | '/hvac/$slug'
     | '/refrigeration/$slug'
     | '/service-areas/$town'
+    | '/blog'
     | '/high-end-appliances'
     | '/hvac'
     | '/refrigeration'
     | '/service-areas'
+    | '/api/blog/sync'
   id:
     | '__root__'
     | '/'
     | '/about'
+    | '/blog-sitemap.xml'
     | '/contact'
     | '/privacy-policy'
+    | '/blog/$slug'
     | '/high-end-appliances/$slug'
     | '/hvac/$slug'
     | '/refrigeration/$slug'
     | '/service-areas/$town'
+    | '/blog/'
     | '/high-end-appliances/'
     | '/hvac/'
     | '/refrigeration/'
     | '/service-areas/'
+    | '/api/blog/sync'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  BlogSitemapDotxmlRoute: typeof BlogSitemapDotxmlRoute
   ContactRoute: typeof ContactRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
+  BlogSlugRoute: typeof BlogSlugRoute
   HighEndAppliancesSlugRoute: typeof HighEndAppliancesSlugRoute
   HvacSlugRoute: typeof HvacSlugRoute
   RefrigerationSlugRoute: typeof RefrigerationSlugRoute
   ServiceAreasTownRoute: typeof ServiceAreasTownRoute
+  BlogIndexRoute: typeof BlogIndexRoute
   HighEndAppliancesIndexRoute: typeof HighEndAppliancesIndexRoute
   HvacIndexRoute: typeof HvacIndexRoute
   RefrigerationIndexRoute: typeof RefrigerationIndexRoute
   ServiceAreasIndexRoute: typeof ServiceAreasIndexRoute
+  ApiBlogSyncRoute: typeof ApiBlogSyncRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -202,6 +254,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog-sitemap.xml': {
+      id: '/blog-sitemap.xml'
+      path: '/blog-sitemap.xml'
+      fullPath: '/blog-sitemap.xml'
+      preLoaderRoute: typeof BlogSitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/contact': {
       id: '/contact'
       path: '/contact'
@@ -214,6 +273,20 @@ declare module '@tanstack/react-router' {
       path: '/privacy-policy'
       fullPath: '/privacy-policy'
       preLoaderRoute: typeof PrivacyPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/': {
+      id: '/blog/'
+      path: '/blog'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/high-end-appliances/': {
@@ -272,22 +345,33 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServiceAreasTownRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/blog/sync': {
+      id: '/api/blog/sync'
+      path: '/api/blog/sync'
+      fullPath: '/api/blog/sync'
+      preLoaderRoute: typeof ApiBlogSyncRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  BlogSitemapDotxmlRoute: BlogSitemapDotxmlRoute,
   ContactRoute: ContactRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
+  BlogSlugRoute: BlogSlugRoute,
   HighEndAppliancesSlugRoute: HighEndAppliancesSlugRoute,
   HvacSlugRoute: HvacSlugRoute,
   RefrigerationSlugRoute: RefrigerationSlugRoute,
   ServiceAreasTownRoute: ServiceAreasTownRoute,
+  BlogIndexRoute: BlogIndexRoute,
   HighEndAppliancesIndexRoute: HighEndAppliancesIndexRoute,
   HvacIndexRoute: HvacIndexRoute,
   RefrigerationIndexRoute: RefrigerationIndexRoute,
   ServiceAreasIndexRoute: ServiceAreasIndexRoute,
+  ApiBlogSyncRoute: ApiBlogSyncRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
