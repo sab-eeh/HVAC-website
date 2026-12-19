@@ -7,6 +7,7 @@ import ServiceCard from "../components/ServiceCard";
 import { Reveal, RevealGroup, RevealItem } from "../components/Reveal";
 import { siteConfig } from "../data/siteConfig";
 import { getCategory, getService, getServicesByCategory } from "../data/services";
+import { towns } from "../data/towns";
 
 export function ServiceDetailPage({ categorySlug, slug }) {
   const category = getCategory(categorySlug);
@@ -33,55 +34,64 @@ export function ServiceDetailPage({ categorySlug, slug }) {
       <section className="container-x py-20 lg:py-28">
         <div className="grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
           <div>
-           <SectionHeading
-  eyebrow="Service Overview"
-  title="What this service covers"
-  text={service.description}
-/>
-{service.slug === "air-conditioners" && (
-  <div className="mt-10">
-    <h2 className="text-2xl font-bold text-[#1D1A17] sm:text-3xl">
-      AC Repair in Pingree Grove & Nearby Areas
-    </h2>
+            <SectionHeading
+              eyebrow="Service Overview"
+              title="What this service covers"
+              text={service.description}
+            />
+            {service.slug === "air-conditioners" && (
+              <LocalContent
+                heading="AC Repair in Pingree Grove & Nearby Areas"
+                paragraphs={[
+                  "Northern Illinois summers bring hot, humid stretches when an air conditioner works its hardest, and that is when most breakdowns happen. Advance Thermo Care repairs central air conditioning for homeowners in Pingree Grove, Huntley, Hampshire, Gilberts and Elgin.",
+                  "The calls we see most often are failed capacitors and contactors, refrigerant leaks, frozen evaporator coils and clogged condensate drains. We find the cause instead of just adding refrigerant, so the same problem doesn't come back a week later.",
+                ]}
+                sections={[
+                  {
+                    title: "AC tune-ups",
+                    text: "Spring is the best time for air conditioning maintenance, before the first heat wave. We clean the coils, check the refrigerant charge and electrical parts, clear the drain line and test airflow so your system runs efficiently all summer.",
+                  },
+                  {
+                    title: "Repair or replace?",
+                    text: "When an older system needs a major repair, such as a compressor, we explain the cost of repairing it against replacing it. If replacement makes more sense, we size the new system with a proper load calculation.",
+                  },
+                ]}
+              />
+            )}
+            {service.slug === "furnaces" && (
+              <LocalContent
+                heading="Furnace Repair in Pingree Grove & Nearby Areas"
+                paragraphs={[
+                  "Pingree Grove winters regularly drop below zero, so a furnace that quits in January is more than an inconvenience. Advance Thermo Care repairs gas, electric and high-efficiency furnaces for homeowners in Pingree Grove, Hampshire, Gilberts, Huntley and Elgin, and we are based right here in Pingree Grove.",
+                  "Many Pingree Grove homes were built in the last twenty years, and their original furnaces are now at the age where igniters, flame sensors, inducer motors and control boards start to fail. These are usually quick repairs once they are diagnosed correctly. We test the whole system and explain what we found and what the repair involves before any work starts.",
+                ]}
+                sections={[
+                  {
+                    title: "Furnace tune-ups",
+                    text: "A yearly tune-up in early fall catches worn parts before the first cold night. We clean and test the burners, flame sensor and blower, check airflow and safety controls, and make sure the furnace is running efficiently.",
+                  },
+                  {
+                    title: "Repair or replace?",
+                    text: "If your furnace is more than about 15 years old and the repair costs more than roughly a third of a new system, replacement often makes more sense. We give you both numbers so you can decide, and we install high-efficiency furnaces when replacement is the better choice.",
+                  },
+                ]}
+              />
+            )}
+            {service.slug === "heat-pumps-ductwork" && (
+              <div className="mt-10">
+                <h2 className="text-2xl font-bold text-[#1D1A17] sm:text-3xl">
+                  Heat Pump Repair Services
+                </h2>
 
-    <p className="mt-4 max-w-3xl text-base leading-7 text-slate-600">
-      Advance Thermo Care provides professional AC repair and air conditioning
-      service for homeowners in Pingree Grove, Hampshire, Gilberts, Huntley,
-      and nearby communities. We diagnose cooling problems, refrigerant
-      issues, frozen coils, electrical faults, airflow problems, and other
-      common air conditioning issues.
-    </p>
-  </div>
-)}
-{service.slug === "furnaces" && (
-  <div className="mt-10">
-    <h2 className="text-2xl font-bold text-[#1D1A17] sm:text-3xl">
-      Furnace Repair in Pingree Grove & Nearby Areas
-    </h2>
-
-    <p className="mt-4 max-w-3xl text-base leading-7 text-slate-600">
-      Advance Thermo Care provides professional furnace repair and heating
-      service for homeowners in Pingree Grove, Hampshire, Gilberts, Huntley,
-      and nearby communities. We diagnose heating problems, ignition issues,
-      airflow problems, blower failures, and other common furnace issues.
-    </p>
-  </div>
-)}
-{service.slug === "heat-pumps-ductwork" && (
-  <div className="mt-10">
-    <h2 className="text-2xl font-bold text-[#1D1A17] sm:text-3xl">
-      Heat Pump Repair Services
-    </h2>
-
-    <p className="mt-4 max-w-3xl text-base leading-7 text-slate-600">
-      Advance Thermo Care provides professional heat pump repair and
-      maintenance in Pingree Grove, IL and surrounding areas. Our technicians
-      diagnose heating and cooling problems, airflow issues, ice buildup,
-      reversing valve problems, defrost system issues, and auxiliary heat
-      concerns to help restore reliable system performance.
-    </p>
-  </div>
-)}
+                <p className="mt-4 max-w-3xl text-base leading-7 text-slate-600">
+                  Advance Thermo Care provides professional heat pump repair and maintenance in
+                  Pingree Grove, IL and surrounding areas. Our technicians diagnose heating and
+                  cooling problems, airflow issues, ice buildup, reversing valve problems, defrost
+                  system issues, and auxiliary heat concerns to help restore reliable system
+                  performance.
+                </p>
+              </div>
+            )}
 
             <div className="mt-12 grid gap-8 sm:grid-cols-2">
               <Reveal>
@@ -198,6 +208,8 @@ export function ServiceDetailPage({ categorySlug, slug }) {
         </div>
       </section>
 
+      <AreasServed serviceTitle={service.title} />
+
       {related.length ? (
         <section className="bg-surface py-20 lg:py-24">
           <div className="container-x">
@@ -227,6 +239,65 @@ export function ServiceDetailPage({ categorySlug, slug }) {
         text="Request an appointment online or call during business hours to discuss your service needs."
       />
     </>
+  );
+}
+
+function LocalContent({ heading, paragraphs, sections }) {
+  return (
+    <div className="mt-10">
+      <h2 className="text-2xl font-bold text-[#1D1A17] sm:text-3xl">{heading}</h2>
+      {paragraphs.map((p) => (
+        <p key={p.slice(0, 40)} className="mt-4 max-w-3xl text-base leading-7 text-slate-600">
+          {p}
+        </p>
+      ))}
+      {sections.map((sec) => (
+        <div key={sec.title} className="mt-8">
+          <h3 className="text-xl font-bold text-[#1D1A17]">{sec.title}</h3>
+          <p className="mt-3 max-w-3xl text-base leading-7 text-slate-600">{sec.text}</p>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+// Links from every service page to the town pages, so visitors and Google can
+// move between a service and the towns where it is offered.
+function AreasServed({ serviceTitle }) {
+  const name = serviceTitle.replace(/\s+in Pingree Grove, IL$/, "");
+  return (
+    <section className="container-x pb-20 lg:pb-24">
+      <div className="rounded-xl border border-border bg-card p-6 sm:p-8">
+        <p className="eyebrow">Areas we serve</p>
+        <h2 className="mt-2 font-display text-2xl font-bold">
+          {name} in Pingree Grove and nearby towns
+        </h2>
+        <div className="mt-5 flex flex-wrap gap-2.5">
+          <Link
+            to="/service-areas"
+            className="rounded-full border border-primary/40 bg-white px-4 py-2 text-sm font-semibold text-primary transition hover:border-primary"
+          >
+            Pingree Grove, IL
+          </Link>
+          {towns.map((t) => (
+            <Link
+              key={t.slug}
+              to="/service-areas/$town"
+              params={{ town: t.slug }}
+              className="rounded-full border border-primary/40 bg-white px-4 py-2 text-sm font-semibold text-primary transition hover:border-primary"
+            >
+              {t.name}, {t.state}
+            </Link>
+          ))}
+          <Link
+            to="/service-areas"
+            className="rounded-full px-4 py-2 text-sm font-semibold text-muted-foreground hover:text-primary"
+          >
+            All service areas →
+          </Link>
+        </div>
+      </div>
+    </section>
   );
 }
 

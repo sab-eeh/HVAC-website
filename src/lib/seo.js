@@ -59,6 +59,7 @@ export function localBusinessSchema() {
       addressCountry: "US",
     },
     areaServed: siteConfig.areasServed.map((name) => ({ "@type": "City", name })),
+    sameAs: siteConfig.social.map((s) => s.href).filter((href) => href && href !== "#"),
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
