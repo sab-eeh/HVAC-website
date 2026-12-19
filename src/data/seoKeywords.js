@@ -9,7 +9,9 @@ const BRAND = " | Advance Thermo Care";
 export const serviceSeo = {
   hvac: {
     furnaces: {
-      title: `Furnace Repair in Pingree Grove & Elgin, IL${BRAND}`,
+      title: `Furnace Repair & Replacement in Pingree Grove, IL${BRAND}`,
+      description:
+        "Furnace and heating repair, maintenance and high-efficiency furnace replacement in Pingree Grove, Elgin, Hampshire and Huntley, IL. Honest repair-or-replace advice.",
     },
     "air-conditioners": {
       title: `AC Repair in Pingree Grove & Huntley, IL${BRAND}`,
@@ -18,7 +20,7 @@ export const serviceSeo = {
       title: `Heat Pump & Ductwork Repair in Pingree Grove, IL${BRAND}`,
     },
     thermostats: {
-      title: `Thermostat Installation & Repair in Pingree Grove, IL${BRAND}`,
+      title: `Thermostat Installation & Repair in Elgin & Pingree Grove, IL${BRAND}`,
       description:
         "Smart and programmable thermostat installation and repair in Pingree Grove, Hampshire, Huntley and Elgin, IL, wired and set up correctly for your heating and cooling.",
     },
