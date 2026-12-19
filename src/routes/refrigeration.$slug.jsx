@@ -1,6 +1,7 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import ServiceDetailPage from "../pages/ServiceDetailPage";
 import { getService } from "../data/services";
+import { getServiceSeo } from "../data/seoKeywords";
 import { pageHead, serviceFaqSchema, serviceSchema } from "../lib/seo";
 
 export const Route = createFileRoute("/refrigeration/$slug")({
@@ -12,10 +13,14 @@ export const Route = createFileRoute("/refrigeration/$slug")({
     if (!service) {
       return { meta: [{ title: "Service not found" }, { name: "robots", content: "noindex" }] };
     }
-    const title = `${service.title} in Pingree Grove, IL | Advance Thermo Care`;
+    const seo = getServiceSeo("refrigeration", params.slug);
+    const base = service.title.includes("Pingree Grove")
+      ? service.title
+      : `${service.title} in Pingree Grove, IL`;
+    const title = seo.title ?? `${base} | Advance Thermo Care`;
     const path = `/refrigeration/${params.slug}`;
     return {
-      ...pageHead({ title, description: service.short, path, type: "article" }),
+      ...pageHead({ title, description: seo.description ?? service.short, path, type: "article" }),
       scripts: [
         {
           type: "application/ld+json",
