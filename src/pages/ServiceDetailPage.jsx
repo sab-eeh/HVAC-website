@@ -60,10 +60,11 @@ export function ServiceDetailPage({ categorySlug, slug }) {
             )}
             {service.slug === "furnaces" && (
               <LocalContent
-                heading="Furnace Repair in Pingree Grove & Nearby Areas"
+                heading="Furnace & Heating Repair in Pingree Grove, IL"
                 paragraphs={[
                   "Pingree Grove winters regularly drop below zero, so a furnace that quits in January is more than an inconvenience. Advance Thermo Care repairs gas, electric and high-efficiency furnaces for homeowners in Pingree Grove, Hampshire, Gilberts, Huntley and Elgin, and we are based right here in Pingree Grove.",
                   "Many Pingree Grove homes were built in the last twenty years, and their original furnaces are now at the age where igniters, flame sensors, inducer motors and control boards start to fail. These are usually quick repairs once they are diagnosed correctly. We test the whole system and explain what we found and what the repair involves before any work starts.",
+                  "When your house won't warm up, the cause is not always the furnace itself. Our heating repair visits also check the thermostat, the gas supply, the venting and the ductwork, so you get one diagnosis for the whole heating system instead of guesswork.",
                 ]}
                 sections={[
                   {
@@ -73,6 +74,29 @@ export function ServiceDetailPage({ categorySlug, slug }) {
                   {
                     title: "Repair or replace?",
                     text: "If your furnace is more than about 15 years old and the repair costs more than roughly a third of a new system, replacement often makes more sense. We give you both numbers so you can decide, and we install high-efficiency furnaces when replacement is the better choice.",
+                  },
+                  {
+                    title: "Furnace replacement in Pingree Grove",
+                    text: "When a new furnace is the right call, we size it to your home with a proper load calculation instead of simply matching the old unit, since an oversized furnace short-cycles and wears out sooner. We remove the old furnace, install and test the new one, and show you how to keep it running well.",
+                  },
+                ]}
+              />
+            )}
+            {service.slug === "thermostats" && (
+              <LocalContent
+                heading="Thermostat Installation in Elgin, Pingree Grove & Nearby Areas"
+                paragraphs={[
+                  "A new thermostat only saves energy if it is wired and set up for the system it controls. Advance Thermo Care installs and repairs thermostats for homeowners in Elgin, Pingree Grove, Huntley, Hampshire, Gilberts and St. Charles.",
+                  "Most of the problems we fix come from do-it-yourself installs: a missing C-wire that makes a smart thermostat go blank, a heat pump set up like a furnace, or a two-stage system running on one stage. We check your equipment first and confirm the thermostat is compatible before we install it.",
+                ]}
+                sections={[
+                  {
+                    title: "Smart thermostat installation",
+                    text: "We install and set up smart and Wi-Fi thermostats from popular brands such as Google Nest, ecobee and Honeywell. We add a C-wire or adapter when one is needed, connect the thermostat to your Wi-Fi and app, and set a schedule that fits your routine.",
+                  },
+                  {
+                    title: "Thermostat repair",
+                    text: "If your thermostat is blank, reading the wrong temperature or not turning the heat or air conditioning on, we test the thermostat, the wiring and the equipment to find the real cause. Sometimes the thermostat is fine and the problem is in the furnace or air conditioner, and we can repair that too.",
                   },
                 ]}
               />

@@ -11,7 +11,7 @@ export const serviceSeo = {
     furnaces: {
       title: `Furnace Repair & Replacement in Pingree Grove, IL${BRAND}`,
       description:
-        "Furnace and heating repair, tune-ups and high-efficiency furnace replacement in Pingree Grove, Elgin, Hampshire and Huntley, IL. Honest repair-or-replace advice.",
+        "Furnace and heating repair, tune-ups and furnace replacement in Pingree Grove, Elgin, Hampshire and Huntley, IL. Honest repair-or-replace advice. Call (708) 981-9065.",
     },
     "air-conditioners": {
       title: `AC Repair & Maintenance in Pingree Grove & Huntley, IL${BRAND}`,
@@ -24,7 +24,7 @@ export const serviceSeo = {
     thermostats: {
       title: `Thermostat Installation & Repair in Elgin & Pingree Grove, IL${BRAND}`,
       description:
-        "Smart and programmable thermostat installation and repair in Pingree Grove, Hampshire, Huntley and Elgin, IL, wired and set up correctly for your heating and cooling.",
+        "Thermostat installation and repair in Elgin, Pingree Grove, Huntley and Hampshire, IL. Smart thermostats (Nest, ecobee, Honeywell) wired and set up correctly.",
     },
   },
   refrigeration: {
