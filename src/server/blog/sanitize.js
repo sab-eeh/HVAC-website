@@ -189,6 +189,12 @@ export function sanitizeArticleHtml(html, { siteHost = "", featuredImage = "", t
 
   // Removing a tag can glue the text around it into a new tag ("<<x>script>"),
   // so repeat until nothing changes.
+  // Drop whole non-video iframes (opening and closing tag) before tag cleaning,
+  // so no stray "</iframe>" is left behind.
+  s = s.replace(/<iframe\b([^>]*)>([\s\S]*?)<\/iframe\s*>/gi, (match, attrs) => {
+    const src = /\ssrc\s*=\s*["']?([^"'\s>]+)/i.exec(attrs)?.[1] ?? "";
+    return VIDEO_EMBED.test(src) ? match : "";
+  });
   const cleanTags = (input) =>
     input.replace(
       /<(\/?)([a-zA-Z][a-zA-Z0-9-]*)((?:\s[^>]*)?)>/g,
