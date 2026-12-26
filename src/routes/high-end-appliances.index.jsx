@@ -6,7 +6,7 @@ import { pageHead } from "../lib/seo";
 const cat = getCategory("high-end-appliances");
 const title = "Appliance Repair in Pingree Grove, IL | Advance Thermo Care";
 const description =
-  "Refrigerator, washer, dryer, oven, dishwasher and microwave repair in Pingree Grove, Hampshire and nearby Illinois towns, plus Sub-Zero, Viking, Wolf and Thermador.";
+  "Refrigerator, washer, dryer, oven and dishwasher repair in Pingree Grove and nearby Illinois towns, plus Sub-Zero, Viking, Wolf and Thermador.";
 
 export const Route = createFileRoute("/high-end-appliances/")({
   head: () => pageHead({ title, description, path: "/high-end-appliances" }),

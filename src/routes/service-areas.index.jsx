@@ -2,11 +2,10 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { pageHead } from "../lib/seo";
 import { towns } from "../data/towns";
 
-const title =
-  "HVAC Service Areas in Pingree Grove, IL | Advance Thermo Care";
+const title = "HVAC Service Areas in Pingree Grove, IL | Advance Thermo Care";
 
 const description =
-  "Find HVAC, heating, cooling, refrigeration and appliance repair in Pingree Grove, Hampshire, Elgin and nearby Illinois communities. Call to confirm availability.";
+  "HVAC, refrigeration and appliance repair in Pingree Grove, Hampshire, Elgin, Huntley, St. Charles and nearby Illinois towns. Call to confirm availability.";
 
 const cities = [
   "Pingree Grove, IL",
@@ -36,11 +35,11 @@ const cities = [
   "Wood Dale, IL",
   "Batavia, IL",
   "Burlington, IL",
-"Genoa, IL",
-"Marengo, IL",
-"Sycamore, IL",
-"Union, IL",
-"Campton Hills, IL",
+  "Genoa, IL",
+  "Marengo, IL",
+  "Sycamore, IL",
+  "Union, IL",
+  "Campton Hills, IL",
 ];
 
 function ServiceAreasPage() {
@@ -58,9 +57,9 @@ function ServiceAreasPage() {
           </h1>
 
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-black/65">
-            Advance Thermo Care provides professional HVAC repair, heating and
-            cooling service, refrigeration repair and high-end appliance repair
-            from our Pingree Grove, Illinois location to surrounding communities.
+            Advance Thermo Care provides professional HVAC repair, heating and cooling service,
+            refrigeration repair and high-end appliance repair from our Pingree Grove, Illinois
+            location to surrounding communities.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
@@ -93,9 +92,8 @@ function ServiceAreasPage() {
           </h2>
 
           <p className="mt-5 leading-relaxed text-black/65">
-            We help homeowners and businesses with heating, cooling,
-            refrigeration and premium appliance systems. Service availability
-            may vary by location and scheduling.
+            We help homeowners and businesses with heating, cooling, refrigeration and premium
+            appliance systems. Service availability may vary by location and scheduling.
           </p>
         </div>
 
@@ -106,8 +104,8 @@ function ServiceAreasPage() {
           >
             <h3 className="text-xl font-bold">HVAC Services</h3>
             <p className="mt-3 text-sm leading-relaxed text-black/60">
-              Furnace repair, AC repair, heat pumps, ductwork, thermostats,
-              maintenance and HVAC troubleshooting.
+              Furnace repair, AC repair, heat pumps, ductwork, thermostats, maintenance and HVAC
+              troubleshooting.
             </p>
           </Link>
 
@@ -117,8 +115,8 @@ function ServiceAreasPage() {
           >
             <h3 className="text-xl font-bold">Refrigeration Repair</h3>
             <p className="mt-3 text-sm leading-relaxed text-black/60">
-              Refrigerators, walk-in coolers, condensers, evaporators and other
-              commercial and residential refrigeration systems.
+              Refrigerators, walk-in coolers, condensers, evaporators and other commercial and
+              residential refrigeration systems.
             </p>
           </Link>
 
@@ -128,8 +126,8 @@ function ServiceAreasPage() {
           >
             <h3 className="text-xl font-bold">High-End Appliance Repair</h3>
             <p className="mt-3 text-sm leading-relaxed text-black/60">
-              Professional service for premium brands including Sub-Zero,
-              Viking, Thermador, Wolf and KitchenAid.
+              Professional service for premium brands including Sub-Zero, Viking, Thermador, Wolf
+              and KitchenAid.
             </p>
           </Link>
         </div>
@@ -148,7 +146,10 @@ function ServiceAreasPage() {
             </h2>
 
             <p className="mt-5 leading-relaxed text-black/65">
-              Our primary service area includes Pingree Grove, Hampshire, Gilberts, Huntley and Elgin, along with nearby Illinois communities such as Dundee, Carpentersville, Algonquin, Barrington and Geneva. Contact Advance Thermo Care to confirm service availability for your location.
+              Our primary service area includes Pingree Grove, Hampshire, Gilberts, Huntley and
+              Elgin, along with nearby Illinois communities such as Dundee, Carpentersville,
+              Algonquin, Barrington and Geneva. Contact Advance Thermo Care to confirm service
+              availability for your location.
             </p>
           </div>
 
@@ -177,31 +178,27 @@ function ServiceAreasPage() {
         </div>
       </section>
 
-{/* Google Map */}
-<section className="container-x pb-16 sm:pb-20">
-  <div className="mb-6 max-w-3xl">
-    <p className="text-sm font-semibold uppercase tracking-[0.2em] text-primary">
-      Find Us
-    </p>
-    <h2 className="mt-3 text-3xl font-bold sm:text-4xl">
-      Visit Advance Thermo Care
-    </h2>
-    <p className="mt-3 leading-relaxed text-black/65">
-      1331 Sedona Dr, Pingree Grove, IL 60140, USA
-    </p>
-  </div>
+      {/* Google Map */}
+      <section className="container-x pb-16 sm:pb-20">
+        <div className="mb-6 max-w-3xl">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-primary">Find Us</p>
+          <h2 className="mt-3 text-3xl font-bold sm:text-4xl">Visit Advance Thermo Care</h2>
+          <p className="mt-3 leading-relaxed text-black/65">
+            1331 Sedona Dr, Pingree Grove, IL 60140, USA
+          </p>
+        </div>
 
-  <div className="overflow-hidden rounded-2xl border border-black/10 bg-white shadow-sm">
-    <iframe
-      title="Advance Thermo Care Google Maps Location"
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2960.31368877749!2d-88.44145092544585!3d42.10075215144696!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880f1707167d467d%3A0x1a62b8fb942f82d2!2s1331%20Sedona%20Dr%2C%20Pingree%20Grove%2C%20IL%2060140%2C%20USA!5e0!3m2!1sen!2s!4v1794518950428!5m2!1sen!2s"
-      className="h-[320px] w-full border-0 sm:h-[420px]"
-      loading="lazy"
-      referrerPolicy="strict-origin-when-cross-origin"
-      allowFullScreen
-    />
-  </div>
-</section>
+        <div className="overflow-hidden rounded-2xl border border-black/10 bg-white shadow-sm">
+          <iframe
+            title="Advance Thermo Care Google Maps Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2960.31368877749!2d-88.44145092544585!3d42.10075215144696!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880f1707167d467d%3A0x1a62b8fb942f82d2!2s1331%20Sedona%20Dr%2C%20Pingree%20Grove%2C%20IL%2060140%2C%20USA!5e0!3m2!1sen!2s!4v1794518950428!5m2!1sen!2s"
+            className="h-[320px] w-full border-0 sm:h-[420px]"
+            loading="lazy"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />
+        </div>
+      </section>
 
       {/* Location */}
       <section className="container-x py-16 sm:py-20">
@@ -215,9 +212,8 @@ function ServiceAreasPage() {
           </h2>
 
           <p className="mt-5 max-w-2xl leading-relaxed text-white/70">
-            Based at 1331 Sedona Dr, Pingree Grove, IL 60140. Contact us to
-            confirm service availability for your location and schedule an
-            appointment.
+            Based at 1331 Sedona Dr, Pingree Grove, IL 60140. Contact us to confirm service
+            availability for your location and schedule an appointment.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">

@@ -11,12 +11,12 @@ export const serviceSeo = {
     furnaces: {
       title: `Furnace Repair & Replacement in Pingree Grove${BRAND}`,
       description:
-        "Furnace and heating repair, tune-ups and furnace replacement in Pingree Grove, Elgin, Hampshire and Huntley, IL. Honest repair-or-replace advice. Call (708) 981-9065.",
+        "Furnace and heating repair, tune-ups and replacement in Pingree Grove, Elgin, Hampshire and Huntley, IL. Honest repair-or-replace advice.",
     },
     "air-conditioners": {
       title: `AC Repair in Pingree Grove & Huntley, IL${BRAND}`,
       description:
-        "Air conditioning repair, tune-ups and replacement in Pingree Grove, Huntley, Hampshire and Elgin, IL: cooling problems, refrigerant leaks, frozen coils and more.",
+        "AC repair, tune-ups and replacement in Pingree Grove, Huntley, Hampshire and Elgin, IL: cooling problems, refrigerant leaks and frozen coils.",
     },
     "heat-pumps-ductwork": {
       title: `Heat Pump & Ductwork Repair in Pingree Grove${BRAND}`,
@@ -46,7 +46,7 @@ export const serviceSeo = {
     "free-standing-refrigerators": {
       title: `Refrigerator Repair in Pingree Grove, IL${BRAND}`,
       description:
-        "Residential and commercial reach-in refrigerator repair in Pingree Grove, Hampshire, Huntley, Elgin and St. Charles, IL: cooling problems, leaks, noises and more.",
+        "Home and commercial refrigerator repair in Pingree Grove, Hampshire, Huntley, Elgin and St. Charles, IL: cooling problems, leaks and noises.",
     },
     "wine-coolers": {
       title: `Wine Cooler Repair in Pingree Grove, IL${BRAND}`,
@@ -63,7 +63,7 @@ export const serviceSeo = {
     viking: {
       title: `Viking Range Repair in Pingree Grove, IL${BRAND}`,
       description:
-        "Viking range, oven, cooktop and refrigerator repair in Pingree Grove, St. Charles, Huntley and nearby Illinois towns. Accurate diagnostics and reliable repairs.",
+        "Viking range, oven, cooktop and refrigerator repair in Pingree Grove, St. Charles, Huntley and nearby Illinois towns, with careful diagnostics.",
     },
     thermador: {
       title: `Thermador Repair in Pingree Grove, IL${BRAND}`,
