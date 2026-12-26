@@ -84,7 +84,7 @@ export const towns = [
     state: "IL",
     county: "Kane and Cook Counties",
     zips: ["60120", "60123", "60124"],
-    title: "HVAC Repair & Commercial Refrigeration in Elgin, IL | Advance Thermo Care",
+    title: "HVAC & Refrigeration Repair in Elgin, IL | Advance Thermo Care",
     metaDescription:
       "Furnace, air conditioning and commercial refrigeration repair in Elgin, IL, including walk-in coolers. Serving homes and businesses. Call 708 981 9065.",
     heading: "HVAC Repair & Commercial Refrigeration in Elgin, IL",
@@ -122,7 +122,7 @@ export const towns = [
     state: "IL",
     county: "Kane County",
     zips: ["60136"],
-    title: "Heating & Air Conditioning Repair in Gilberts, IL | Advance Thermo Care",
+    title: "Heating & AC Repair in Gilberts, IL | Advance Thermo Care",
     metaDescription:
       "Furnace, AC, heat pump and appliance repair in Gilberts, IL from a local Pingree Grove company. Reliable diagnostics and repairs. Call 708 981 9065.",
     heading: "Heating & Air Conditioning Repair in Gilberts, IL",
@@ -160,7 +160,7 @@ export const towns = [
     state: "IL",
     county: "Kane County",
     zips: ["60174", "60175"],
-    title: "High-End Appliance & HVAC Repair in St. Charles, IL | Advance Thermo Care",
+    title: "Appliance & HVAC Repair in St. Charles, IL | Advance Thermo Care",
     metaDescription:
       "Sub-Zero, Viking, Thermador and Wolf repair plus furnace, AC and commercial refrigeration service in St. Charles, IL. Call 708 981 9065.",
     heading: "High-End Appliance & HVAC Repair in St. Charles, IL",

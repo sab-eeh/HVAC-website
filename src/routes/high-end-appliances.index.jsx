@@ -4,8 +4,7 @@ import { getCategory } from "../data/services";
 import { pageHead } from "../lib/seo";
 
 const cat = getCategory("high-end-appliances");
-const title =
-  "Appliance Repair in Pingree Grove, IL: Washer, Dryer, Oven & More | Advance Thermo Care";
+const title = "Appliance Repair in Pingree Grove, IL | Advance Thermo Care";
 const description =
   "Refrigerator, washer, dryer, oven, dishwasher and microwave repair in Pingree Grove, Hampshire and nearby Illinois towns, plus Sub-Zero, Viking, Wolf and Thermador.";
 
