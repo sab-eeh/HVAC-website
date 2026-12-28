@@ -78,6 +78,14 @@ export const services = [
     ],
     faqs: [
       {
+        q: "Why is my furnace blowing cold air?",
+        a: "The most common causes are a dirty filter, a failed igniter or flame sensor, a tripped safety switch or a thermostat set to fan only. Check the filter and thermostat first; if it still blows cold, call us for a diagnosis.",
+      },
+      {
+        q: "Do you install new furnaces?",
+        a: "Yes. When replacement makes more sense than repair, we size and install new high-efficiency furnaces for homes in Pingree Grove, Elgin, Huntley, Hampshire and nearby towns.",
+      },
+      {
   q: "Do you provide furnace repair in Pingree Grove, IL?",
   a: "Yes. Advance Thermo Care provides furnace repair and maintenance for homes in Pingree Grove and nearby communities.",
 },
@@ -126,6 +134,14 @@ export const services = [
       "Better humidity control",
     ],
     faqs: [
+      {
+        q: "Why is my AC running but not cooling?",
+        a: "Usually a dirty filter or coil, a frozen evaporator, low refrigerant from a leak, or a failed capacitor on the outdoor unit. We test the system to find the cause instead of just adding refrigerant.",
+      },
+      {
+        q: "Do you install new air conditioners?",
+        a: "Yes. If your AC is old or needs a major repair such as a compressor, we size and install a new system for homes in Pingree Grove, Elgin, Huntley and nearby towns.",
+      },
       {
         q: "Why does my AC freeze up?",
         a: "Almost always low airflow or low refrigerant. Both need diagnosis — adding refrigerant alone hides a leak.",
@@ -364,6 +380,10 @@ description:
     ],
     faqs: [
       {
+        q: "Do you repair walk-in coolers in Elgin and Huntley?",
+        a: "Yes. We repair walk-in coolers and freezers for restaurants and food businesses in Elgin, Huntley, Pingree Grove, Hampshire, St. Charles and nearby towns.",
+      },
+      {
         q: "Do you offer maintenance contracts?",
         a: "Yes — scheduled visits with documented readings and priority response.",
       },
@@ -407,6 +427,14 @@ description:
       "Fast turnaround on common parts",
     ],
     faqs: [
+      {
+        q: "Why is my refrigerator not cooling but the freezer works?",
+        a: "This usually points to a blocked or frosted vent between the sections, a failed evaporator fan, a defrost problem or a stuck damper. These are common, repairable problems.",
+      },
+      {
+        q: "Do you repair ice makers and water dispensers?",
+        a: "Yes. We repair ice makers that stop making ice, leak or jam, and water dispensers that don't flow.",
+      },
       {
         q: "Is it worth repairing a refrigerator?",
         a: "Often yes, especially for units under 10 years old or premium models.",
@@ -497,6 +525,14 @@ description:
       "Long-term maintenance guidance",
     ],
     faqs: [
+      {
+        q: "Why is my Sub-Zero refrigerator not cooling?",
+        a: "On Sub-Zero units the most common cause is a dirty condenser, followed by a failed fan, a sensor or a control problem. Because Sub-Zero uses two cooling systems, one section can warm up while the other stays cold.",
+      },
+      {
+        q: "Why is the service light on my Sub-Zero?",
+        a: "On many Sub-Zero models the service light is a reminder to clean the condenser. If it stays on after cleaning, or the unit isn't cooling, it should be checked.",
+      },
       {
         q: "Do you work on older Sub-Zero units?",
         a: "Yes, including legacy 500 and 600 series built-ins.",
