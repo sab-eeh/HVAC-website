@@ -13,7 +13,16 @@ export const submitContactRequest = createServerFn({ method: "POST" })
       };
     }
 
+    const { spamReason, isOutsideIllinois } = await import("../server/contact/spam");
+    const reason = spamReason(validation.data);
+    if (reason) {
+      // Drop it quietly: no database row, no emails, and a normal answer to the bot.
+      console.info("Contact spam blocked:", reason);
+      return { success: true };
+    }
+
     const request = normalizeContactRequest(validation.data);
+    const outsideArea = isOutsideIllinois(request.zip_code);
 
     try {
       const [
@@ -23,11 +32,15 @@ export const submitContactRequest = createServerFn({ method: "POST" })
         import("../server/contact/repository"),
         import("../server/contact/email"),
       ]);
+      if (await isRepeatSubmission(request)) {
+        console.info("Contact spam blocked: repeat");
+        return { success: true };
+      }
       const requestId = await insertContactRequest(request);
       console.info("Contact request created", requestId);
 
       try {
-        await sendOwnerNotification(request);
+        await sendOwnerNotification(request, { outsideArea });
         await safelyUpdateEmailStatus(
           updateContactEmailStatus,
           requestId,
@@ -43,6 +56,13 @@ export const submitContactRequest = createServerFn({ method: "POST" })
           "failed",
         );
         console.info("Owner notification failed", requestId);
+      }
+
+      // No automatic confirmation for ZIP codes outside Illinois: these are often
+      // bots using someone else's email. The owner still gets the request.
+      if (outsideArea) {
+        console.info("Customer confirmation skipped (outside Illinois)", requestId);
+        return { success: true };
       }
 
       try {
@@ -94,5 +114,27 @@ async function safelyUpdateEmailStatus(updateContactEmailStatus, requestId, fiel
     await updateContactEmailStatus(requestId, field, status);
   } catch {
     console.info("Contact email status update failed", requestId);
+  }
+}
+
+// More than 2 requests from the same email or phone in 10 minutes is treated as spam.
+async function isRepeatSubmission(request) {
+  try {
+    const { getSupabaseServerClient } = await import("../server/contact/supabase");
+    const since = new Date(Date.now() - 10 * 60 * 1000).toISOString();
+    const recent = (column, value) =>
+      getSupabaseServerClient()
+        .from("contact_requests")
+        .select("id", { count: "exact", head: true })
+        .gte("created_at", since)
+        .eq(column, value);
+    const [byEmail, byPhone] = await Promise.all([
+      recent("email", request.email),
+      recent("phone", request.phone),
+    ]);
+    if (byEmail.error || byPhone.error) return false;
+    return Math.max(byEmail.count ?? 0, byPhone.count ?? 0) >= 2;
+  } catch {
+    return false; // never block a real customer because the check failed
   }
 }

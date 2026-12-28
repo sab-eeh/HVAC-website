@@ -17,6 +17,14 @@ const validDate = (value) => {
   );
 };
 
+// Appointment dates must be from yesterday (time zones) up to one year ahead.
+const dateInRange = (value) => {
+  if (!value) return true;
+  const day = Date.parse(`${value}T00:00:00Z`);
+  const now = Date.now();
+  return day >= now - 2 * 86400000 && day <= now + 366 * 86400000;
+};
+
 export const contactRequestSchema = z
   .object({
     name: z.string().trim().min(2, "Please enter your name.").max(100, "Name is too long."),
@@ -31,10 +39,10 @@ export const contactRequestSchema = z
       .trim()
       .email("Please enter a valid email address.")
       .max(254, "Email is too long."),
-      zipCode: z
-  .string()
-  .trim()
-  .regex(/^\d{5}(-\d{4})?$/, "Please enter a valid ZIP code."),
+    zipCode: z
+      .string()
+      .trim()
+      .regex(/^\d{5}(-\d{4})?$/, "Please enter a valid ZIP code."),
     service: z
       .string()
       .trim()
@@ -46,13 +54,18 @@ export const contactRequestSchema = z
           message: "Please select a valid service.",
         },
       ),
-    date: optionalText(10).refine(
-      (value) => Boolean(!value || (/^\d{4}-\d{2}-\d{2}$/.test(value) && validDate(value))),
-      { message: "Please enter a valid date." },
-    ),
+    date: optionalText(10)
+      .refine(
+        (value) => Boolean(!value || (/^\d{4}-\d{2}-\d{2}$/.test(value) && validDate(value))),
+        { message: "Please enter a valid date." },
+      )
+      .refine(dateInRange, { message: "Please choose a date from today onward." }),
     time: optionalText(40).refine((value) => !value || allowedTimes.includes(value), {
       message: "Please select a valid time.",
     }),
     message: optionalText(2000),
+    // Anti-spam fields, filled in by the form itself (see ContactForm.jsx).
+    website: optionalText(200),
+    elapsedMs: z.number().optional(),
   })
   .strict();

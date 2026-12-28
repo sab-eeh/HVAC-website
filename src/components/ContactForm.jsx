@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { submitContactRequest } from "../lib/contact";
 import { CheckCircle2, Loader2 } from "lucide-react";
 import { services } from "../data/services";
@@ -14,6 +14,7 @@ const empty = {
   date: "",
   time: "",
   message: "",
+  website: "", // honeypot: hidden from people, bots fill it in
 };
 
 const field =
@@ -25,6 +26,16 @@ export function ContactForm() {
   const [status, setStatus] = useState("idle");
   const [fieldErrors, setFieldErrors] = useState({});
   const submittingRef = useRef(false);
+  const startedAtRef = useRef(0);
+  const [today, setToday] = useState("");
+
+  useEffect(() => {
+    startedAtRef.current = Date.now();
+    const d = new Date();
+    setToday(
+      `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`,
+    );
+  }, []);
 
   const set = (key) => (e) => setValues((v) => ({ ...v, [key]: e.target.value }));
 
@@ -32,7 +43,8 @@ export function ContactForm() {
     e.preventDefault();
     if (status === "loading" || submittingRef.current) return;
 
-    const validation = contactRequestSchema.safeParse(values);
+    const elapsedMs = startedAtRef.current ? Date.now() - startedAtRef.current : undefined;
+    const validation = contactRequestSchema.safeParse({ ...values, elapsedMs });
     if (!validation.success) {
       const errors = validation.error.flatten().fieldErrors;
       setFieldErrors(errors);
@@ -52,12 +64,13 @@ export function ContactForm() {
         throw new Error("Contact request failed");
       }
       if (typeof window.gtag === "function") {
-  window.gtag("event", "conversion", {
-    send_to: "AW-18558825958/nWQGCOHUhbgdEObrxJFF",
-  });
-}
+        window.gtag("event", "conversion", {
+          send_to: "AW-18558825958/nWQGCOHUhbgdEObrxJFF",
+        });
+      }
       setStatus("success");
       setValues(empty);
+      startedAtRef.current = Date.now();
     } catch {
       setStatus("error");
     } finally {
@@ -98,6 +111,20 @@ export function ContactForm() {
       <p className="mt-2 text-sm text-muted-foreground">
         Tell us what's going on and your preferred time — we'll confirm the appointment.
       </p>
+
+      {/* Honeypot: off-screen and skipped by keyboard and screen readers. Only bots fill it. */}
+      <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
+        <label htmlFor="website">Website</label>
+        <input
+          id="website"
+          name="website"
+          type="text"
+          tabIndex={-1}
+          autoComplete="off"
+          value={values.website}
+          onChange={set("website")}
+        />
+      </div>
 
       <div className="mt-6 grid gap-5 sm:grid-cols-2">
         <div>
@@ -151,25 +178,25 @@ export function ContactForm() {
           <FieldError id="email-error" message={errorFor("email")} />
         </div>
         <div className="sm:col-span-2">
-  <label className={labelCls} htmlFor="zipCode">
-    ZIP Code
-  </label>
-  <input
-    id="zipCode"
-    type="text"
-    inputMode="numeric"
-    autoComplete="postal-code"
-    required
-    value={values.zipCode}
-    onChange={set("zipCode")}
-    className={`mt-2 ${field}`}
-    placeholder="e.g. 60140"
-    maxLength={10}
-    aria-invalid={Boolean(errorFor("zipCode"))}
-    aria-describedby={errorFor("zipCode") ? "zipCode-error" : undefined}
-  />
-  <FieldError id="zipCode-error" message={errorFor("zipCode")} />
-</div>
+          <label className={labelCls} htmlFor="zipCode">
+            ZIP Code
+          </label>
+          <input
+            id="zipCode"
+            type="text"
+            inputMode="numeric"
+            autoComplete="postal-code"
+            required
+            value={values.zipCode}
+            onChange={set("zipCode")}
+            className={`mt-2 ${field}`}
+            placeholder="e.g. 60140"
+            maxLength={10}
+            aria-invalid={Boolean(errorFor("zipCode"))}
+            aria-describedby={errorFor("zipCode") ? "zipCode-error" : undefined}
+          />
+          <FieldError id="zipCode-error" message={errorFor("zipCode")} />
+        </div>
         <div className="sm:col-span-2">
           <label className={labelCls} htmlFor="service">
             Service
@@ -200,6 +227,7 @@ export function ContactForm() {
           <input
             id="date"
             type="date"
+            min={today || undefined}
             value={values.date}
             onChange={set("date")}
             className={`mt-2 ${field}`}
@@ -216,7 +244,6 @@ export function ContactForm() {
             <option value="">Any time</option>
             <option>Morning (8am – 12pm)</option>
             <option>Afternoon (12pm – 4pm)</option>
-            
           </select>
           <FieldError id="time-error" message={errorFor("time")} />
         </div>
@@ -263,14 +290,14 @@ export function ContactForm() {
         )}
       </Button>
       <p className="mt-3 text-center text-xs text-muted-foreground">
-       Our team will contact you during business hours to confirm service availability.
+        Our team will contact you during business hours to confirm service availability.
       </p>
       <a
-  href="/privacy-policy"
-  className="mt-2 block text-center text-xs text-primary underline underline-offset-4"
->
-  Privacy Policy
-</a>
+        href="/privacy-policy"
+        className="mt-2 block text-center text-xs text-primary underline underline-offset-4"
+      >
+        Privacy Policy
+      </a>
     </form>
   );
 }

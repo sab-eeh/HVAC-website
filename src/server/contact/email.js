@@ -10,14 +10,14 @@ const BUSINESS_HOURS = ["Mon-Fri 8:00 AM-5:00 PM", "Sat 9:00 AM-5:00 PM", "Sunda
 let transporter;
 let verificationPromise;
 
-export async function sendOwnerNotification(request) {
+export async function sendOwnerNotification(request, { outsideArea = false } = {}) {
   const notificationEmail = getRequiredEmailEnv("CONTACT_NOTIFICATION_EMAIL");
   const details = getRequestDetails(request);
 
   await sendMail({
     to: notificationEmail,
     replyTo: details.email,
-    subject: `New Service Request - ${safeHeaderValue(details.name)}`,
+    subject: `${outsideArea ? "[Outside Illinois ZIP - check before replying] " : ""}New Service Request - ${safeHeaderValue(details.name)}`,
     text: ownerText(details),
     html: ownerHtml(details),
   });
