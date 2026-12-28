@@ -246,6 +246,14 @@ description:
     ],
     faqs: [
       {
+        q: "Why is my thermostat blank?",
+        a: "A blank thermostat usually means dead batteries, a tripped breaker or furnace safety switch, a blown fuse on the furnace control board, or a missing C-wire on a smart thermostat. We test the wiring and the system to find which one it is.",
+      },
+      {
+        q: "Why won't my thermostat turn on the heat or AC?",
+        a: "Check that it is set to Heat or Cool and the temperature setting is past the room temperature. If it still won't start the system, the problem may be the wiring, the thermostat itself, or the furnace or AC, and we can test all three.",
+      },
+      {
         q: "Will a smart thermostat work with my system?",
         a: "Usually, but multi-stage and heat pump systems need correct configuration. We verify compatibility first.",
       },
@@ -292,6 +300,10 @@ description:
     ],
     faqs: [
       {
+        q: "Why does my refrigeration compressor keep shutting off on high pressure?",
+        a: "The most common cause is a dirty condenser coil or a failed condenser fan, which keeps the system from getting rid of heat. Cleaning the coil and repairing the fan usually fixes it before the compressor is damaged.",
+      },
+      {
         q: "How often should condenser coils be cleaned?",
         a: "Every 3–6 months in commercial settings, annually for lighter-duty systems.",
       },
@@ -335,6 +347,10 @@ description:
       "Lower run time",
     ],
     faqs: [
+      {
+        q: "Why is my walk-in freezer not defrosting?",
+        a: "A walk-in freezer that ices up usually has a failed defrost heater, defrost timer or controller, a bad termination sensor, or a door that isn't sealing. We test the defrost system and fix the part that failed.",
+      },
       {
         q: "Why does my evaporator keep icing?",
         a: "Typically a defrost failure, restricted airflow, or a refrigerant charge problem.",
@@ -480,6 +496,10 @@ description:
     ],
     faqs: [
       {
+        q: "Why is my wine cooler not cooling?",
+        a: "Common causes are a dirty condenser, a failed fan, a bad thermostat or sensor, or a door seal that doesn't close properly. On built-in units, blocked ventilation in the cabinet is also a frequent cause.",
+      },
+      {
         q: "What temperature should a wine cooler hold?",
         a: "Generally 45–55°F for whites and 55–65°F for reds, with minimal fluctuation.",
       },
@@ -578,6 +598,10 @@ description:
     ],
     faqs: [
       {
+        q: "Why won't my Viking oven heat up?",
+        a: "On gas Viking ovens the most common cause is a weak oven igniter; on electric models it is usually a failed bake or broil element, a sensor or the control. We test each part before replacing anything.",
+      },
+      {
         q: "Why do my burners keep clicking?",
         a: "Usually a wet or cracked igniter, or a misaligned burner cap. Both are quick fixes.",
       },
@@ -619,6 +643,10 @@ description:
     ],
     faqs: [
       {
+        q: "Why won't my Thermador gas burner light?",
+        a: "Usually the burner cap is out of place, the igniter is dirty or wet, or the spark module has failed. If cleaning and reseating the cap doesn't help, we can test the igniter and spark module.",
+      },
+      {
         q: "What do induction error codes mean?",
         a: "They usually point to a specific power module or sensor — we read them at the board.",
       },
@@ -659,6 +687,10 @@ description:
       "Longer appliance service life",
     ],
     faqs: [
+      {
+        q: "Why won't my Wolf range burner light?",
+        a: "A Wolf burner that clicks but won't light usually has a misaligned burner cap, a clogged port or a worn igniter. If the burner doesn't click at all, the spark module or switch may need to be replaced.",
+      },
       {
         q: "Why is my Wolf oven off by 25 degrees?",
         a: "Typically a calibration offset or an aging temperature probe — both correctable.",
@@ -703,6 +735,14 @@ description:
       "Clean, respectful in-home service",
     ],
     faqs: [
+      {
+        q: "Why is my KitchenAid refrigerator not cooling?",
+        a: "Frequent causes are a dirty condenser coil, a failed evaporator or condenser fan, a defrost problem or a faulty control board. We diagnose the cause and give you a repair price before any work starts.",
+      },
+      {
+        q: "Why won't my KitchenAid dishwasher drain?",
+        a: "Most often the filter or drain hose is clogged, the garbage disposal connection is blocked, or the drain pump has failed. We clear blockages and replace the pump if needed.",
+      },
       {
         q: "Is a dishwasher repair worth it?",
         a: "For most premium units, yes — drain and spray issues are inexpensive to correct.",
