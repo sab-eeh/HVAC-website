@@ -385,11 +385,11 @@ description:
       },
       {
         q: "Do you offer maintenance contracts?",
-        a: "Yes — scheduled visits with documented readings and priority response.",
+        a: "Yes — scheduled maintenance visits with documented temperature readings.",
       },
       {
-        q: "Can you service the system after hours?",
-        a: "Yes, we schedule around business hours whenever possible.",
+        q: "When do you schedule walk-in cooler service?",
+        a: "We work by appointment during business hours, Monday to Friday 8 AM to 5 PM and Saturday 9 AM to 5 PM, and we try to schedule visits around your busiest times.",
       },
       {
         q: "Do you install new walk-ins?",
