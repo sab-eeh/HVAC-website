@@ -192,6 +192,196 @@ export const towns = [
     ],
     nearby: ["elgin-il", "gilberts-il", "pingree-grove-il"],
   },
+  {
+    slug: "algonquin-il",
+    name: "Algonquin",
+    state: "IL",
+    county: "McHenry and Kane Counties",
+    zips: ["60102"],
+    title: "Furnace & AC Repair in Algonquin, IL | Advance Thermo Care",
+    metaDescription:
+      "Furnace, AC, heat pump and high-end appliance repair in Algonquin, IL, on both sides of the Fox River. Local technicians from nearby Pingree Grove.",
+    heading: "Furnace, AC & Appliance Repair in Algonquin, IL",
+    intro:
+      "Algonquin sits on both sides of the Fox River, in McHenry and Kane counties, a short drive from our Pingree Grove base. We repair furnaces, air conditioners, heat pumps and premium kitchen appliances for Algonquin homes on both sides of the river.",
+    body: [
+      "Algonquin has a wide mix of homes, from older houses near the river and the historic downtown to large subdivisions along the Randall Road corridor. That means we see everything from aging furnaces that need careful safety checks to newer high-efficiency systems with control boards, inducer motors and condensate problems. Whatever the age of your system, we find the real cause before recommending a repair.",
+      "Many larger Algonquin homes also have two-story layouts where the upstairs runs hot in summer and cold in winter. Along with repairs, we can check airflow and ductwork so every floor stays comfortable.",
+    ],
+    localFocus: [
+      "High-efficiency furnace repairs: igniters, flame sensors, inducer motors and condensate drains",
+      "AC repair and replacement for larger two-story homes",
+      "Upstairs hot and cold spots: airflow and ductwork checks",
+      "Sub-Zero, Wolf and Viking repair in remodeled kitchens",
+    ],
+    faqs: [
+      {
+        q: "Do you serve both sides of Algonquin?",
+        a: "Yes. We serve Algonquin on both the McHenry County and Kane County sides of the Fox River, ZIP code 60102.",
+      },
+      {
+        q: "My upstairs is always warmer than downstairs. Can you fix that?",
+        a: "Often, yes. Uneven temperatures usually come from airflow, duct or return problems rather than the furnace or AC itself. We check the system and explain what will actually help.",
+      },
+      {
+        q: "Can you repair a high-efficiency furnace?",
+        a: "Yes. We repair high-efficiency furnaces, including igniter, flame sensor, inducer motor, pressure switch and condensate drain problems.",
+      },
+    ],
+    nearby: ["lake-in-the-hills-il", "carpentersville-il", "huntley-il"],
+  },
+  {
+    slug: "lake-in-the-hills-il",
+    name: "Lake in the Hills",
+    state: "IL",
+    county: "McHenry County",
+    zips: ["60156"],
+    title: "Furnace & AC Repair in Lake in the Hills, IL | Advance Thermo Care",
+    metaDescription:
+      "Furnace, AC, heat pump and thermostat repair in Lake in the Hills, IL. Honest repair-or-replace advice for aging systems from a nearby Pingree Grove company.",
+    heading: "Furnace & AC Repair in Lake in the Hills, IL",
+    intro:
+      "Lake in the Hills is in McHenry County, between Algonquin and Huntley, and an easy drive from our Pingree Grove base. We repair furnaces, air conditioners, heat pumps and thermostats for homes throughout the village.",
+    body: [
+      "A large share of Lake in the Hills homes were built during the village's big growth years, and many of them still have their first or second furnace and air conditioner. Systems at that age commonly need new igniters, capacitors, blower motors and control boards, and some are reaching the point where a replacement makes more sense than another repair. We give you the honest numbers for both so you can decide.",
+      "We also help homeowners upgrading to smart thermostats. Older systems often need a C-wire or a different setup before a new thermostat will work properly, and we make sure it is wired and set up correctly the first time.",
+    ],
+    localFocus: [
+      "Repair-or-replace advice for original furnaces and AC units",
+      "Capacitor, contactor and blower motor repairs",
+      "Smart thermostat installation, including C-wire setup",
+      "Annual furnace and AC tune-ups",
+    ],
+    faqs: [
+      {
+        q: "Do you service homes in Lake in the Hills?",
+        a: "Yes. We serve all of Lake in the Hills, ZIP code 60156, for furnace, AC, heat pump and thermostat repair.",
+      },
+      {
+        q: "Is it worth repairing an older air conditioner?",
+        a: "It depends on the age and the repair. A capacitor or contactor is usually worth fixing; a failed compressor on an old system often is not. We explain both options before any work starts.",
+      },
+      {
+        q: "Can you install a smart thermostat on my older system?",
+        a: "Usually, yes. Some older systems need a C-wire or an adapter first. We check compatibility and set everything up so it works with your furnace and AC.",
+      },
+    ],
+    nearby: ["algonquin-il", "huntley-il", "carpentersville-il"],
+  },
+  {
+    slug: "carpentersville-il",
+    name: "Carpentersville",
+    state: "IL",
+    county: "Kane County",
+    zips: ["60110"],
+    title: "HVAC & Appliance Repair in Carpentersville, IL | Advance Thermo Care",
+    metaDescription:
+      "Furnace, AC, heat pump and appliance repair in Carpentersville, IL, for older homes near the Fox River and newer ones out west. Call (708) 981-9065.",
+    heading: "Heating, AC & Appliance Repair in Carpentersville, IL",
+    intro:
+      "Carpentersville runs along the Fox River in Kane County, just east of our Pingree Grove base. We repair furnaces, air conditioners, heat pumps, refrigerators and kitchen appliances for Carpentersville homes and businesses.",
+    body: [
+      "Carpentersville has some of the area's older neighborhoods, including homes in Meadowdale that date back to the 1950s, alongside much newer subdivisions on the west side. Older homes often have aging furnaces, undersized ductwork and wiring that needs attention when equipment is replaced, while newer homes tend to need repairs on builder-grade systems that are now wearing out. We work on both.",
+      "When an older furnace or AC needs replacing, we size the new system for your home with a proper load calculation instead of simply matching the old unit, so it heats and cools evenly and does not cycle on and off.",
+    ],
+    localFocus: [
+      "Furnace safety checks and repairs on older systems",
+      "Replacement sizing with a load calculation for older homes",
+      "AC repair and replacement for newer subdivisions",
+      "Refrigerator and kitchen appliance repair",
+    ],
+    faqs: [
+      {
+        q: "Do you work on older homes in Carpentersville?",
+        a: "Yes. We repair and replace furnaces and air conditioners in older Carpentersville homes, including checking the ductwork and venting that older systems rely on.",
+      },
+      {
+        q: "Do you serve all of Carpentersville?",
+        a: "Yes. We serve Carpentersville, ZIP code 60110, on both the river side and the newer west side.",
+      },
+      {
+        q: "My furnace is very old. Is it safe?",
+        a: "An old furnace is not automatically unsafe, but it should be inspected, especially the heat exchanger, venting and safety controls. We check these and tell you honestly what we find.",
+      },
+    ],
+    nearby: ["algonquin-il", "elgin-il", "gilberts-il"],
+  },
+  {
+    slug: "south-elgin-il",
+    name: "South Elgin",
+    state: "IL",
+    county: "Kane County",
+    zips: ["60177"],
+    title: "HVAC & Appliance Repair in South Elgin, IL | Advance Thermo Care",
+    metaDescription:
+      "Furnace, AC, heat pump, thermostat and appliance repair in South Elgin, IL. Local technicians from nearby Pingree Grove. Call (708) 981-9065 to schedule.",
+    heading: "HVAC & Appliance Repair in South Elgin, IL",
+    intro:
+      "South Elgin sits along the Fox River in Kane County, between Elgin and St. Charles. We repair furnaces, air conditioners, heat pumps, thermostats and kitchen appliances for homes throughout the village.",
+    body: [
+      "South Elgin has grown a lot over the last few decades, and many of its subdivisions now have furnaces and air conditioners that are 15 to 25 years old. That is the age when igniters, flame sensors, capacitors and blower motors commonly fail, and when homeowners start weighing repair against replacement. We explain what failed, what it costs to fix, and when a new system makes more sense.",
+      "Because South Elgin is between Elgin and St. Charles, it fits naturally into our regular routes across the Fox Valley. Call during business hours and we will let you know the earliest time we can get there.",
+    ],
+    localFocus: [
+      "Furnace and AC repairs on 15–25 year old systems",
+      "Honest repair-or-replace estimates",
+      "Heat pump and thermostat service",
+      "Refrigerator and kitchen appliance repair",
+    ],
+    faqs: [
+      {
+        q: "Do you serve South Elgin, IL?",
+        a: "Yes. We serve South Elgin, ZIP code 60177, for furnace, AC, heat pump, thermostat and appliance repair.",
+      },
+      {
+        q: "How soon can you get to South Elgin?",
+        a: "Same-day service is often available during business hours. Call (708) 981-9065 and we will tell you the earliest time we can come out.",
+      },
+      {
+        q: "Do you do furnace tune-ups in South Elgin?",
+        a: "Yes. A yearly tune-up in early fall catches worn parts before the first cold night and keeps the furnace running efficiently.",
+      },
+    ],
+    nearby: ["elgin-il", "st-charles-il", "geneva-il"],
+  },
+  {
+    slug: "geneva-il",
+    name: "Geneva",
+    state: "IL",
+    county: "Kane County",
+    zips: ["60134"],
+    title: "Appliance & HVAC Repair in Geneva, IL | Advance Thermo Care",
+    metaDescription:
+      "Sub-Zero, Wolf and Viking repair, furnace and AC service, and restaurant refrigeration repair in Geneva, IL, the Kane County seat. Call (708) 981-9065.",
+    heading: "Appliance, HVAC & Refrigeration Repair in Geneva, IL",
+    intro:
+      "Geneva is the Kane County seat, on the Fox River just south of St. Charles. We repair premium kitchen appliances, furnaces and air conditioners for Geneva homes, and refrigeration equipment for local restaurants and shops.",
+    body: [
+      "Geneva has many older and historic homes as well as newer neighborhoods, and a lot of updated kitchens with built-in and professional-style appliances. We repair Sub-Zero, Wolf, Viking, Thermador and KitchenAid equipment, from cooling problems on built-in refrigerators to igniter and control faults on ranges and ovens.",
+      "Downtown Geneva, around Third Street, has a busy mix of restaurants and food shops. We service walk-in coolers, freezers and reach-in refrigerators for those businesses, and we handle furnace and AC repairs for homes across Geneva.",
+    ],
+    localFocus: [
+      "Sub-Zero and built-in refrigerator repair",
+      "Wolf, Viking and Thermador range and oven repair",
+      "Walk-in cooler and freezer service for downtown restaurants",
+      "Furnace and AC repair in older and newer homes",
+    ],
+    faqs: [
+      {
+        q: "Do you repair Sub-Zero and Wolf appliances in Geneva?",
+        a: "Yes. We repair Sub-Zero refrigerators and Wolf ranges and ovens in Geneva, along with Viking, Thermador and KitchenAid.",
+      },
+      {
+        q: "Do you service restaurant refrigeration in downtown Geneva?",
+        a: "Yes. We repair and maintain walk-in coolers, freezers and reach-in units for Geneva restaurants and food businesses, by appointment during business hours.",
+      },
+      {
+        q: "Do you serve all of Geneva?",
+        a: "Yes. We serve Geneva, ZIP code 60134, for appliance, heating, cooling and refrigeration repair.",
+      },
+    ],
+    nearby: ["st-charles-il", "south-elgin-il", "elgin-il"],
+  },
 ];
 
 // Pingree Grove is the home base. It has no separate town page: links point to the main service-areas page.
