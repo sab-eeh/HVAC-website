@@ -142,6 +142,8 @@ function layout(title, content) {
 }
 
 function section(title, content) {
+  // Rows may come as an array; join them so no commas appear between table rows.
+  if (Array.isArray(content)) content = content.join("");
   return `<h2 style="margin:28px 0 12px;color:#123047;font-family:Arial,sans-serif;font-size:15px;line-height:22px;text-transform:uppercase;letter-spacing:1px;">${title}</h2><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-top:1px solid #dbe4e9;">${content}</table>`;
 }
 
