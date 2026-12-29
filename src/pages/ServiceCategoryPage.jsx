@@ -30,39 +30,39 @@ export function ServiceCategoryPage({ categorySlug }) {
           text={category.description}
         />
         {categorySlug === "hvac" && (
-  <p className="mt-6 max-w-3xl text-sm leading-6 text-muted-foreground">
-    Looking for{" "}
-    <a
-      href="/hvac/air-conditioners"
-      className="font-semibold text-primary underline underline-offset-4"
-    >
-      AC repair in Pingree Grove, IL
-    </a>
-    ? Advance Thermo Care provides professional air conditioning repair and
-    maintenance for local homes.
-  </p>
-)}
+          <p className="mt-6 max-w-3xl text-sm leading-6 text-muted-foreground">
+            Looking for{" "}
+            <a
+              href="/hvac/air-conditioners"
+              className="font-semibold text-primary underline underline-offset-4"
+            >
+              AC repair in Pingree Grove, IL
+            </a>
+            ? Advance Thermo Care provides professional air conditioning repair and maintenance for
+            local homes.
+          </p>
+        )}
 
-{categorySlug === "hvac" && (
-  <p className="mt-4 max-w-3xl text-sm leading-6 text-muted-foreground">
-    Looking for{" "}
-    <a
-      href="/hvac/furnaces"
-      className="font-semibold text-primary underline underline-offset-4"
-    >
-      furnace repair in Pingree Grove, IL
-    </a>
-    ? Advance Thermo Care provides professional furnace repair, maintenance,
-    and heating service for local homes.
-  </p>
-)}
+        {categorySlug === "hvac" && (
+          <p className="mt-4 max-w-3xl text-sm leading-6 text-muted-foreground">
+            Looking for{" "}
+            <a
+              href="/hvac/furnaces"
+              className="font-semibold text-primary underline underline-offset-4"
+            >
+              furnace repair in Pingree Grove, IL
+            </a>
+            ? Advance Thermo Care provides professional furnace repair, maintenance, and heating
+            service for local homes.
+          </p>
+        )}
 
         <RevealGroup className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((s) => (
             <ServiceCard
               key={s.slug}
               title={s.title}
-              description={s.short}
+              description={s.card ?? s.short}
               image={s.image}
               items={s.benefits.slice(0, 3)}
               to={`/${category.slug}/$slug`}

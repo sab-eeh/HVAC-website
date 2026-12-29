@@ -4,7 +4,7 @@ import { getCategory } from "../data/services";
 import { pageHead } from "../lib/seo";
 
 const cat = getCategory("hvac");
-const title = "HVAC Repair: Furnace & AC in Pingree Grove, IL | Advance Thermo Care";
+const title = "Heating & Cooling Services in Pingree Grove | Advance Thermo Care";
 const description =
   "Furnace and AC repair, tune-ups and replacement, plus heat pump, ductwork and thermostat service in Pingree Grove, Elgin, Hampshire and Huntley, IL.";
 

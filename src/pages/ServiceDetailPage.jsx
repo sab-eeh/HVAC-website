@@ -198,7 +198,7 @@ export function ServiceDetailPage({ categorySlug, slug }) {
 
           <aside className="lg:sticky lg:top-28 lg:self-start">
             <div className="rounded-xl border border-border bg-card p-6 shadow-soft">
-              <p className="eyebrow">More in {category.title}</p>
+              <p className="eyebrow">More {service.categoryTitle} services</p>
               <ul className="mt-4 space-y-1">
                 {getServicesByCategory(categorySlug).map((s) => (
                   <li key={s.slug}>
@@ -239,14 +239,14 @@ export function ServiceDetailPage({ categorySlug, slug }) {
           <div className="container-x">
             <SectionHeading
               eyebrow="Related Services"
-              title={`Other ${category.title.toLowerCase()} services`}
+              title={`Other ${service.categoryTitle.toLowerCase()} services`}
             />
             <RevealGroup className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((s) => (
                 <ServiceCard
                   key={s.slug}
-                  title={s.title}
-                  description={s.short}
+                  title={s.title.replace(/ in Pingree Grove.*$/, "")}
+                  description={s.card ?? s.short}
                   image={s.image}
                   to={`/${category.slug}/$slug`}
                   params={{ slug: s.slug }}

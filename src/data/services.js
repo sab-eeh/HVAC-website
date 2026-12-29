@@ -11,35 +11,35 @@ export const categories = [
   {
     slug: "hvac",
     title: "HVAC",
-    
-heading: "HVAC Repair in Pingree Grove, IL",
-short: "AC repair, furnace repair, heat pump service, ductwork and thermostat solutions.",
-description:
-  "Need heating or cooling repair? Advance Thermo Care provides residential HVAC repair, maintenance and ductwork services in Hampshire, Pingree Grove and nearby Illinois communities. Contact us by phone or request service online. Ask about same-day appointments; availability is confirmed when you contact us.",
+
+    heading: "HVAC Repair in Pingree Grove, IL",
+    short: "AC repair, furnace repair, heat pump service, ductwork and thermostat solutions.",
+    description:
+      "Need heating or cooling repair? Advance Thermo Care provides residential HVAC repair, maintenance and ductwork services in Hampshire, Pingree Grove and nearby Illinois communities. Contact us by phone or request service online. Ask about same-day appointments; availability is confirmed when you contact us.",
 
     image: hvacImg,
   },
   {
     slug: "refrigeration",
-   title: "Commercial Refrigeration Repair in Pingree Grove, IL",
-heading: "Commercial Refrigeration Repair in Pingree Grove, IL",
-short:
-  "Need commercial refrigeration repair in Pingree Grove, IL? Advance Thermo Care repairs walk-in coolers, commercial freezers, refrigerators, condensers and evaporators.",
-description:
-  "Advance Thermo Care provides commercial and residential refrigeration repair in Pingree Grove, Hampshire and nearby Illinois communities. Our services include walk-in cooler repair, commercial freezer repair, commercial refrigerator repair, wine cooler service, and condenser and evaporator diagnostics. If refrigeration equipment is not holding temperature, runs constantly, leaks, makes unusual noises or develops ice buildup, our technicians can inspect the system, identify the cause and recommend the appropriate repair. Contact Advance Thermo Care to request service.",
+    title: "Commercial Refrigeration Repair in Pingree Grove, IL",
+    heading: "Commercial Refrigeration Repair in Pingree Grove, IL",
+    short:
+      "Need commercial refrigeration repair in Pingree Grove, IL? Advance Thermo Care repairs walk-in coolers, commercial freezers, refrigerators, condensers and evaporators.",
+    description:
+      "Advance Thermo Care provides commercial and residential refrigeration repair in Pingree Grove, Hampshire and nearby Illinois communities. Our services include walk-in cooler repair, commercial freezer repair, commercial refrigerator repair, wine cooler service, and condenser and evaporator diagnostics. If refrigeration equipment is not holding temperature, runs constantly, leaks, makes unusual noises or develops ice buildup, our technicians can inspect the system, identify the cause and recommend the appropriate repair. Contact Advance Thermo Care to request service.",
     image: refrigerationImg,
   },
   {
     slug: "high-end-appliances",
-   title: "Home Appliance Repair",
+    title: "Home Appliance Repair",
 
-heading: "Home Appliance Repair in Pingree Grove, IL",
+    heading: "Home Appliance Repair in Pingree Grove, IL",
 
-short:
-  "Need home appliance repair in Pingree Grove or Hampshire, IL? Advance Thermo Care repairs refrigerators, washers, dryers, ovens, dishwashers and microwaves.",
+    short:
+      "Need home appliance repair in Pingree Grove or Hampshire, IL? Advance Thermo Care repairs refrigerators, washers, dryers, ovens, dishwashers and microwaves.",
 
-description:
-  "Advance Thermo Care provides residential home appliance repair in Pingree Grove, Hampshire and nearby Illinois communities. We service refrigerators, washing machines, dryers, ovens, dishwashers and microwaves, as well as select premium appliances from Sub-Zero, Viking, Thermador, Wolf and KitchenAid. Our technicians diagnose appliance problems, explain the recommended repair and help restore reliable operation. Contact Advance Thermo Care to request an appliance service appointment.",
+    description:
+      "Advance Thermo Care provides residential home appliance repair in Pingree Grove, Hampshire and nearby Illinois communities. We service refrigerators, washing machines, dryers, ovens, dishwashers and microwaves, as well as select premium appliances from Sub-Zero, Viking, Thermador, Wolf and KitchenAid. Our technicians diagnose appliance problems, explain the recommended repair and help restore reliable operation. Contact Advance Thermo Care to request an appliance service appointment.",
     image: appliancesImg,
   },
 ];
@@ -51,10 +51,11 @@ export const services = [
     category: "hvac",
     categoryTitle: "HVAC",
     title: "Furnace Repair in Pingree Grove, IL",
+    card: "Furnace repair, tune-ups and replacement for gas, electric and high-efficiency systems.",
     short:
-  "Need furnace repair in Pingree Grove, IL? Advance Thermo Care provides professional furnace repair, maintenance, and troubleshooting for homes in Pingree Grove and nearby areas.",
+      "Need furnace repair in Pingree Grove, IL? Advance Thermo Care provides professional furnace repair, maintenance, and troubleshooting for homes in Pingree Grove and nearby areas.",
     description:
-  "Need reliable furnace repair in Pingree Grove, IL? Advance Thermo Care provides professional repair and maintenance for gas, electric and high-efficiency furnaces in Pingree Grove, Hampshire and nearby Illinois communities. Our technicians diagnose common heating problems such as furnaces blowing cold air, frequent cycling, ignition failures, faulty flame sensors, airflow problems, unusual noises and system shutdowns. We inspect the system to identify the cause and recommend the appropriate repair or maintenance. Contact Advance Thermo Care to request furnace service.",
+      "Need reliable furnace repair in Pingree Grove, IL? Advance Thermo Care provides professional repair and maintenance for gas, electric and high-efficiency furnaces in Pingree Grove, Hampshire and nearby Illinois communities. Our technicians diagnose common heating problems such as furnaces blowing cold air, frequent cycling, ignition failures, faulty flame sensors, airflow problems, unusual noises and system shutdowns. We inspect the system to identify the cause and recommend the appropriate repair or maintenance. Contact Advance Thermo Care to request furnace service.",
     image: heroImg,
     commonProblems: [
       "Furnace runs but blows cold air",
@@ -86,9 +87,9 @@ export const services = [
         a: "Yes. When replacement makes more sense than repair, we size and install new high-efficiency furnaces for homes in Pingree Grove, Elgin, Huntley, Hampshire and nearby towns.",
       },
       {
-  q: "Do you provide furnace repair in Pingree Grove, IL?",
-  a: "Yes. Advance Thermo Care provides furnace repair and maintenance for homes in Pingree Grove and nearby communities.",
-},
+        q: "Do you provide furnace repair in Pingree Grove, IL?",
+        a: "Yes. Advance Thermo Care provides furnace repair and maintenance for homes in Pingree Grove and nearby communities.",
+      },
       {
         q: "How often should a furnace be serviced?",
         a: "Once a year, ideally in early fall before the heating season starts.",
@@ -108,10 +109,11 @@ export const services = [
     category: "hvac",
     categoryTitle: "HVAC",
     title: "AC Repair in Pingree Grove, IL",
-   short:
-  "Need AC repair in Pingree Grove, IL? Advance Thermo Care provides professional air conditioning repair, maintenance, and troubleshooting for homes in Pingree Grove and nearby areas.",
+    card: "Central air conditioning repair, tune-ups and replacement.",
+    short:
+      "Need AC repair in Pingree Grove, IL? Advance Thermo Care provides professional air conditioning repair, maintenance, and troubleshooting for homes in Pingree Grove and nearby areas.",
     description:
-           "Looking for AC repair in Pingree Grove, IL? Advance Thermo Care diagnoses and repairs central air conditioning systems, including cooling problems, refrigerant issues, frozen coils, electrical faults and system breakdowns.",
+      "Looking for AC repair in Pingree Grove, IL? Advance Thermo Care diagnoses and repairs central air conditioning systems, including cooling problems, refrigerant issues, frozen coils, electrical faults and system breakdowns.",
     image: hvacImg,
     commonProblems: [
       "System runs but the house never cools",
@@ -155,9 +157,9 @@ export const services = [
         a: "Yes, including multi-zone systems and inverter units.",
       },
       {
-  q: "Do you provide AC repair in Pingree Grove, IL?",
-  a: "Yes. Advance Thermo Care provides AC repair and maintenance for homes in Pingree Grove and nearby communities.",
-},
+        q: "Do you provide AC repair in Pingree Grove, IL?",
+        a: "Yes. Advance Thermo Care provides AC repair and maintenance for homes in Pingree Grove and nearby communities.",
+      },
     ],
   },
   {
@@ -165,9 +167,11 @@ export const services = [
     category: "hvac",
     categoryTitle: "HVAC",
     title: "Heat Pump Repair & Ductwork Services",
- short: "Need heat pump repair in Pingree Grove or Hampshire, IL? Advance Thermo Care provides local heat pump repair and maintenance. Request service today.",
-description:
-  "Advance Thermo Care provides professional heat pump repair and maintenance in Pingree Grove, Hampshire and nearby Illinois communities. If your heat pump is not heating or cooling properly, runs constantly, switches to auxiliary heat, builds ice on the outdoor unit, makes unusual noises or struggles to maintain a comfortable temperature, our technicians can inspect the system and identify the problem. We also check airflow, thermostat settings, electrical components and ductwork where needed. Contact Advance Thermo Care to discuss your heat pump problem and request a service appointment.",
+    card: "Heat pump repair and service, plus ductwork and airflow fixes.",
+    short:
+      "Need heat pump repair in Pingree Grove or Hampshire, IL? Advance Thermo Care provides local heat pump repair and maintenance. Request service today.",
+    description:
+      "Advance Thermo Care provides professional heat pump repair and maintenance in Pingree Grove, Hampshire and nearby Illinois communities. If your heat pump is not heating or cooling properly, runs constantly, switches to auxiliary heat, builds ice on the outdoor unit, makes unusual noises or struggles to maintain a comfortable temperature, our technicians can inspect the system and identify the problem. We also check airflow, thermostat settings, electrical components and ductwork where needed. Contact Advance Thermo Care to discuss your heat pump problem and request a service appointment.",
     image: processImg,
     commonProblems: [
       "Heat pump not switching between heating and cooling",
@@ -176,53 +180,54 @@ description:
       "Rooms that never reach temperature",
       "Leaky, undersized or crushed ducts",
     ],
-   solutions: [
-  "Heat pump heating and cooling diagnostics",
-  "Reversing valve and defrost system diagnostics",
-  "Auxiliary and emergency heat troubleshooting",
-  "Static pressure and airflow testing",
-  "Duct sealing, insulation and repair",
-  "Zoning and register balancing",
-],
-   benefits: [
-  "Reliable heating and cooling performance",
-  "Better comfort and balanced temperatures",
-  "Improved airflow with less duct loss",
-  "Efficient operation in cold weather",
-  "Reduced strain from properly maintained equipment",
-],
+    solutions: [
+      "Heat pump heating and cooling diagnostics",
+      "Reversing valve and defrost system diagnostics",
+      "Auxiliary and emergency heat troubleshooting",
+      "Static pressure and airflow testing",
+      "Duct sealing, insulation and repair",
+      "Zoning and register balancing",
+    ],
+    benefits: [
+      "Reliable heating and cooling performance",
+      "Better comfort and balanced temperatures",
+      "Improved airflow with less duct loss",
+      "Efficient operation in cold weather",
+      "Reduced strain from properly maintained equipment",
+    ],
     faqs: [
-  {
-    q: "What are the signs that a heat pump needs repair?",
-    a: "Common signs include poor heating or cooling, weak airflow, unusual noises, ice buildup, frequent cycling, or a heat pump that runs continuously. Professional diagnosis can identify the cause and determine the right repair.",
-  },
-  {
-    q: "Why is my heat pump not heating or cooling properly?",
-    a: "Several issues can cause poor heating or cooling, including airflow restrictions, refrigerant problems, reversing valve issues, defrost system problems, or incorrect controls. We inspect the system to identify the cause.",
-  },
-  {
-    q: "Why is my heat pump covered in ice?",
-    a: "Some frost can be normal during winter, but excessive ice can indicate airflow restrictions, defrost problems, refrigerant issues, or other equipment problems. A technician should inspect the system before the issue gets worse.",
-  },
-  {
-    q: "How often should a heat pump be serviced?",
-    a: "Regular professional maintenance helps keep a heat pump operating efficiently and can identify developing problems before they become major repairs. We recommend having the system inspected regularly based on its age and usage.",
-  },
-  {
-    q: "Do you provide heat pump repair in Pingree Grove, IL?",
-    a: "Yes. Advance Thermo Care provides heat pump repair, maintenance, and ductwork services in Pingree Grove, IL and surrounding areas.",
-  },
-],
+      {
+        q: "What are the signs that a heat pump needs repair?",
+        a: "Common signs include poor heating or cooling, weak airflow, unusual noises, ice buildup, frequent cycling, or a heat pump that runs continuously. Professional diagnosis can identify the cause and determine the right repair.",
+      },
+      {
+        q: "Why is my heat pump not heating or cooling properly?",
+        a: "Several issues can cause poor heating or cooling, including airflow restrictions, refrigerant problems, reversing valve issues, defrost system problems, or incorrect controls. We inspect the system to identify the cause.",
+      },
+      {
+        q: "Why is my heat pump covered in ice?",
+        a: "Some frost can be normal during winter, but excessive ice can indicate airflow restrictions, defrost problems, refrigerant issues, or other equipment problems. A technician should inspect the system before the issue gets worse.",
+      },
+      {
+        q: "How often should a heat pump be serviced?",
+        a: "Regular professional maintenance helps keep a heat pump operating efficiently and can identify developing problems before they become major repairs. We recommend having the system inspected regularly based on its age and usage.",
+      },
+      {
+        q: "Do you provide heat pump repair in Pingree Grove, IL?",
+        a: "Yes. Advance Thermo Care provides heat pump repair, maintenance, and ductwork services in Pingree Grove, IL and surrounding areas.",
+      },
+    ],
   },
   {
     slug: "thermostats",
     category: "hvac",
     categoryTitle: "HVAC",
     title: "Thermostat Installation & Repair",
-short:
-  "Smart thermostat installation, repair and system integration in Pingree Grove, IL and surrounding areas.",
-description:
-  "We provide thermostat installation, repair and control setup throughout Pingree Grove, IL and nearby communities. Our team works with smart thermostats, multi-stage systems, C-wire installation, sensors and zone controls to improve comfort, efficiency and reliable HVAC operation.",
+    card: "Smart and programmable thermostat installation and repair.",
+    short:
+      "Smart thermostat installation, repair and system integration in Pingree Grove, IL and surrounding areas.",
+    description:
+      "We provide thermostat installation, repair and control setup throughout Pingree Grove, IL and nearby communities. Our team works with smart thermostats, multi-stage systems, C-wire installation, sensors and zone controls to improve comfort, efficiency and reliable HVAC operation.",
     image: thermostatImg,
     commonProblems: [
       "Thermostat blank or losing power",
