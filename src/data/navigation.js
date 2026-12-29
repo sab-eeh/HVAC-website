@@ -9,7 +9,8 @@ export const mainNav = [
 ];
 
 export const serviceNav = categories.map((cat) => ({
-  label: cat.title,
+  // Short menu label; the long keyword title belongs on the category page itself.
+  label: cat.slug === "refrigeration" ? "Commercial Refrigeration" : cat.title,
   to: `/${cat.slug}`,
   slug: cat.slug,
   short: cat.short,
