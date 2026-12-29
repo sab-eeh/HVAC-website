@@ -11,8 +11,9 @@ export const categories = [
   {
     slug: "hvac",
     title: "HVAC",
+    label: "HVAC",
 
-    heading: "HVAC Repair in Pingree Grove, IL",
+    heading: "Heating & Cooling Services in Pingree Grove, IL",
     short: "AC repair, furnace repair, heat pump service, ductwork and thermostat solutions.",
     description:
       "Need heating or cooling repair? Advance Thermo Care provides residential HVAC repair, maintenance and ductwork services in Hampshire, Pingree Grove and nearby Illinois communities. Contact us by phone or request service online. Ask about same-day appointments; availability is confirmed when you contact us.",
@@ -21,8 +22,9 @@ export const categories = [
   },
   {
     slug: "refrigeration",
+    label: "Commercial refrigeration",
     title: "Commercial Refrigeration Repair in Pingree Grove, IL",
-    heading: "Commercial Refrigeration Repair in Pingree Grove, IL",
+    heading: "Commercial Refrigeration Repair in Pingree Grove & Elgin, IL",
     short:
       "Need commercial refrigeration repair in Pingree Grove, IL? Advance Thermo Care repairs walk-in coolers, commercial freezers, refrigerators, condensers and evaporators.",
     description:
@@ -31,6 +33,7 @@ export const categories = [
   },
   {
     slug: "high-end-appliances",
+    label: "Appliance repair",
     title: "Home Appliance Repair",
 
     heading: "Home Appliance Repair in Pingree Grove, IL",
@@ -51,6 +54,8 @@ export const services = [
     category: "hvac",
     categoryTitle: "HVAC",
     title: "Furnace Repair in Pingree Grove, IL",
+    h1: "Furnace Repair in Pingree Grove, IL",
+    keyword: "furnace repair",
     card: "Furnace repair, tune-ups and replacement for gas, electric and high-efficiency systems.",
     short:
       "Need furnace repair in Pingree Grove, IL? Advance Thermo Care provides professional furnace repair, maintenance, and troubleshooting for homes in Pingree Grove and nearby areas.",
@@ -109,6 +114,8 @@ export const services = [
     category: "hvac",
     categoryTitle: "HVAC",
     title: "AC Repair in Pingree Grove, IL",
+    h1: "AC Repair in Pingree Grove, IL",
+    keyword: "AC repair",
     card: "Central air conditioning repair, tune-ups and replacement.",
     short:
       "Need AC repair in Pingree Grove, IL? Advance Thermo Care provides professional air conditioning repair, maintenance, and troubleshooting for homes in Pingree Grove and nearby areas.",
@@ -166,7 +173,9 @@ export const services = [
     slug: "heat-pumps-ductwork",
     category: "hvac",
     categoryTitle: "HVAC",
-    title: "Heat Pump Repair & Ductwork Services",
+    title: "Heat Pump & Ductwork Repair",
+    h1: "Heat Pump & Ductwork Repair in Pingree Grove, IL",
+    keyword: "heat pump and ductwork repair",
     card: "Heat pump repair and service, plus ductwork and airflow fixes.",
     short:
       "Need heat pump repair in Pingree Grove or Hampshire, IL? Advance Thermo Care provides local heat pump repair and maintenance. Request service today.",
@@ -223,6 +232,8 @@ export const services = [
     category: "hvac",
     categoryTitle: "HVAC",
     title: "Thermostat Installation & Repair",
+    h1: "Thermostat Installation & Repair in Elgin & Pingree Grove, IL",
+    keyword: "thermostat installation and repair",
     card: "Smart and programmable thermostat installation and repair.",
     short:
       "Smart thermostat installation, repair and system integration in Pingree Grove, IL and surrounding areas.",
@@ -278,7 +289,9 @@ export const services = [
     slug: "condenser",
     category: "refrigeration",
     categoryTitle: "Refrigeration",
-    title: "Condenser Services",
+    title: "Condenser Repair",
+    h1: "Refrigeration Condenser Repair in Pingree Grove, IL",
+    keyword: "condenser repair",
     short: "Condensing unit repair, cleaning and replacement.",
     description:
       "The condenser rejects heat from the system — when it's dirty, undercharged or failing, everything downstream suffers. We service air-cooled and remote condensing units for residential and commercial refrigeration.",
@@ -326,7 +339,9 @@ export const services = [
     slug: "evaporator",
     category: "refrigeration",
     categoryTitle: "Refrigeration",
-    title: "Evaporator Services",
+    title: "Evaporator Coil Repair",
+    h1: "Evaporator Coil & Defrost Repair in Pingree Grove, IL",
+    keyword: "evaporator coil repair",
     short: "Evaporator coil, defrost and airflow diagnostics.",
     description:
       "Evaporator problems show up as ice, uneven temperatures and humidity issues. We diagnose defrost circuits, metering devices and airflow rather than simply adding refrigerant.",
@@ -374,7 +389,9 @@ export const services = [
     slug: "walk-in-coolers",
     category: "refrigeration",
     categoryTitle: "Refrigeration",
-    title: "Walk-In Cooler Repair in Pingree Grove, IL",
+    title: "Walk-In Cooler & Freezer Repair",
+    h1: "Walk-In Cooler & Freezer Repair in Pingree Grove & Elgin, IL",
+    keyword: "walk-in cooler and freezer repair",
     short: "Walk-in cooler and freezer repair, maintenance and installation.",
     description:
       "Walk-ins are business-critical. We handle sealed systems, controls, doors, panels and gaskets, plus preventive maintenance programs that keep temperatures logged and stable.",
@@ -422,7 +439,9 @@ export const services = [
     slug: "free-standing-refrigerators",
     category: "refrigeration",
     categoryTitle: "Refrigeration",
-    title: "Free Standing Refrigerators",
+    title: "Refrigerator Repair",
+    h1: "Refrigerator Repair in Pingree Grove, IL",
+    keyword: "refrigerator repair",
     short: "Residential and commercial reach-in refrigerator repair.",
     description:
       "Reach-ins, prep tables and residential refrigerators — cooling, ice, water and control repairs handled with correct parts and clean workmanship.",
@@ -474,7 +493,9 @@ export const services = [
     slug: "wine-coolers",
     category: "refrigeration",
     categoryTitle: "Refrigeration",
-    title: "Wine Cooler Services",
+    title: "Wine Cooler Repair",
+    h1: "Wine Cooler Repair in Pingree Grove, IL",
+    keyword: "wine cooler repair",
     short: "Wine cellar and wine refrigeration repair and calibration.",
     description:
       "Wine storage demands tight temperature and humidity control. We service built-in and free-standing wine coolers, dual-zone units and small cellar systems.",
@@ -524,7 +545,9 @@ export const services = [
     slug: "sub-zero",
     category: "high-end-appliances",
     categoryTitle: "High-End Appliances",
-    title: "Sub-Zero Appliance Service",
+    title: "Sub-Zero Repair",
+    h1: "Sub-Zero Refrigerator Repair in Pingree Grove & St. Charles, IL",
+    keyword: "Sub-Zero refrigerator repair",
     short: "Built-in Sub-Zero refrigeration repair and maintenance.",
     description:
       "Sub-Zero built-ins use dual refrigeration systems and platform-specific controls. We diagnose sealed systems, condenser assemblies and electronic controls without damaging your cabinetry.",
@@ -576,7 +599,9 @@ export const services = [
     slug: "viking",
     category: "high-end-appliances",
     categoryTitle: "High-End Appliances",
-    title: "Viking Appliance Service",
+    title: "Viking Repair",
+    h1: "Viking Range & Oven Repair in Pingree Grove, IL",
+    keyword: "Viking range and oven repair",
     short: "Viking range, oven and refrigeration repair.",
     description:
       "Professional-grade Viking ranges, ovens and refrigeration serviced by technicians familiar with their burner assemblies, ignition systems and control platforms.",
@@ -621,7 +646,9 @@ export const services = [
     slug: "thermador",
     category: "high-end-appliances",
     categoryTitle: "High-End Appliances",
-    title: "Thermador Appliance Service",
+    title: "Thermador Repair",
+    h1: "Thermador Appliance Repair in Pingree Grove, IL",
+    keyword: "Thermador appliance repair",
     short: "Thermador cooktop, oven and refrigeration specialists.",
     description:
       "Star burner cooktops, steam and speed ovens, and built-in refrigeration — we service the full Thermador lineup with proper diagnostics and OEM-grade parts.",
@@ -666,7 +693,9 @@ export const services = [
     slug: "wolf",
     category: "high-end-appliances",
     categoryTitle: "High-End Appliances",
-    title: "Wolf Appliance Service",
+    title: "Wolf Repair",
+    h1: "Wolf Range & Oven Repair in Pingree Grove, IL",
+    keyword: "Wolf range and oven repair",
     short: "Wolf range, cooktop and oven repair.",
     description:
       "Dual-fuel and gas Wolf ranges, rangetops, wall ovens and modules. We restore ignition, calibration and convection performance to factory specification.",
@@ -714,7 +743,9 @@ export const services = [
     slug: "kitchenaid",
     category: "high-end-appliances",
     categoryTitle: "High-End Appliances",
-    title: "KitchenAid Appliance Service",
+    title: "KitchenAid Repair",
+    h1: "KitchenAid Appliance Repair in Pingree Grove, IL",
+    keyword: "KitchenAid appliance repair",
     short: "KitchenAid refrigerator, oven and dishwasher repair.",
     description:
       "Full-line KitchenAid service — refrigeration, cooking and dishwashers — with the same diagnostic care we bring to every premium appliance.",

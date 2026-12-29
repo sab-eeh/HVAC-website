@@ -20,6 +20,8 @@ export const serviceSeo = {
     },
     "heat-pumps-ductwork": {
       title: `Heat Pump & Ductwork Repair in Pingree Grove${BRAND}`,
+      description:
+        "Heat pump repair and service, plus ductwork and airflow fixes, in Pingree Grove, Hampshire, Huntley and Elgin, IL. Icing, weak heat and uneven rooms.",
     },
     thermostats: {
       title: `Thermostat Installation & Repair in Elgin, IL${BRAND}`,

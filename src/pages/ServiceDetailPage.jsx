@@ -20,7 +20,7 @@ export function ServiceDetailPage({ categorySlug, slug }) {
     <>
       <PageHero
         eyebrow={category.title}
-        title={service.title}
+        title={service.h1 ?? service.title}
         text={service.short}
         image={service.image}
         imageAlt={service.title}
@@ -36,7 +36,7 @@ export function ServiceDetailPage({ categorySlug, slug }) {
           <div>
             <SectionHeading
               eyebrow="Service Overview"
-              title="What this service covers"
+              title={`What our ${service.keyword ?? "service"} service covers`}
               text={service.description}
             />
             {service.slug === "air-conditioners" && (
@@ -120,8 +120,8 @@ export function ServiceDetailPage({ categorySlug, slug }) {
             <div className="mt-12 grid gap-8 sm:grid-cols-2">
               <Reveal>
                 <h3 className="flex items-center gap-2 font-display text-lg font-bold">
-                  <AlertTriangle className="h-4.5 w-4.5 text-primary" aria-hidden="true" /> Common
-                  Problems
+                  <AlertTriangle className="h-4.5 w-4.5 text-primary" aria-hidden="true" />{" "}
+                  {`Common ${(service.keyword ?? "").replace(/ (installation and )?repair$/, "") || "service"} problems`}
                 </h3>
                 <ul className="mt-4 space-y-3">
                   {service.commonProblems.map((p) => (
@@ -232,7 +232,7 @@ export function ServiceDetailPage({ categorySlug, slug }) {
         </div>
       </section>
 
-      <AreasServed serviceTitle={service.title} />
+      <AreasServed keyword={service.keyword} />
 
       {related.length ? (
         <section className="bg-surface py-20 lg:py-24">
@@ -259,7 +259,7 @@ export function ServiceDetailPage({ categorySlug, slug }) {
       ) : null}
 
       <CTASection
-        title={`Book ${service.title.toLowerCase()} with a certified technician`}
+        title={`Schedule ${service.keyword ?? "service"} in Pingree Grove, IL`}
         text="Request an appointment online or call during business hours to discuss your service needs."
       />
     </>
@@ -287,8 +287,8 @@ function LocalContent({ heading, paragraphs, sections }) {
 
 // Links from every service page to the town pages, so visitors and Google can
 // move between a service and the towns where it is offered.
-function AreasServed({ serviceTitle }) {
-  const name = serviceTitle.replace(/\s+in Pingree Grove, IL$/, "");
+function AreasServed({ keyword }) {
+  const name = keyword ? keyword.charAt(0).toUpperCase() + keyword.slice(1) : "Service";
   return (
     <section className="container-x pb-20 lg:pb-24">
       <div className="rounded-xl border border-border bg-card p-6 sm:p-8">

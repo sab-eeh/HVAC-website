@@ -26,7 +26,7 @@ export function ServiceCategoryPage({ categorySlug }) {
       <section className="container-x py-20 lg:py-28">
         <SectionHeading
           eyebrow="Overview"
-          title={`${category.title} service, done to specification`}
+          title={`${category.label ?? category.title} service, done to specification`}
           text={category.description}
         />
         {categorySlug === "hvac" && (
@@ -76,7 +76,7 @@ export function ServiceCategoryPage({ categorySlug }) {
       <Stats />
       <WhyChooseUs image={category.image} imageAlt={`${category.title} technician at work`} />
       <CTASection
-        title={`Need ${category.title.toLowerCase()} service today?`}
+        title={`Need ${category.label === "HVAC" ? "HVAC" : (category.label ?? category.title).toLowerCase()} service today?`}
         text="Call for immediate dispatch or request an appointment online — we'll confirm your window quickly."
       />
     </>
